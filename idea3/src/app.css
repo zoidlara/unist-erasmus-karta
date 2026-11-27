@@ -1,0 +1,42 @@
+/* Palette shared with idea 2 (idea2/README.md §6), plus map-specific tones. */
+:root {
+  --bg: #E8E4DA;          /* warm beige (panel, idea 2 background) */
+  --ink: #14213D;         /* dark navy */
+  --ink-soft: #4A5568;
+  --count: #1F6FB5;
+  --non-eu: #F05A28;
+  --line: #CFC8B8;
+  --rule: #E3DED2;          /* hairlines inside the panel */
+  --paper: #F7F5F0;         /* panel background */
+  --surface: #FFFFFF;
+  --surface-sunk: #F0EDE5;
+  --surface-hover: rgba(20, 33, 61, 0.05);
+  --bar: rgba(31, 111, 181, 0.09); /* unit-row bars */
+  --link: #1F5FA0;
+  --focus: #F05A28;
+  /* map */
+  --sea: #DCE3E2;
+  --land: #F3EFE6;
+  --land-halo: rgba(243, 239, 230, 0.92);
+  --coast: #C9C1AE;
+  --border: #D3CAB6;
+  --graticule: rgba(20, 33, 61, 0.05);
+  /* type: bundled locally, no external requests */
+  /* Archivo (self-hosted via @fontsource, same family as idea 2); width axis for the expanded display cuts */
+  --font: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 14px;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow: hidden;
+}
+#app { height: 100%; }
+button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

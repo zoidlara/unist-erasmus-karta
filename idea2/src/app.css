@@ -1,0 +1,40 @@
+:root {
+  /* README §6 tokens (eyeballed from the video; to be checked against UNIST brand) */
+  --bg: #e8e4da;
+  --ink: #14213d;
+  --muted: #59606e;
+  --line-mediteran: #0b5faa;
+  --line-srednja: #4f86bf;
+  --line-zapadna: #a9cbe6;
+  --line-sjever: #3fb27f;
+  --line-jugoistok: #c8b99a;
+  --line-svijet: #f06fa8;
+  --non-eu: #f05a28;
+  --count: #1f6fb5;
+  --panel: #f6f4ee;
+  --rule: rgba(20, 33, 61, 0.18);
+  --font: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --shadow: 0 8px 28px rgba(20, 33, 61, 0.16), 0 1px 3px rgba(20, 33, 61, 0.12);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+#app { height: 100dvh; }
+button { font: inherit; color: inherit; }
+a { color: var(--count); }
+:focus-visible { outline: 2.5px solid var(--count); outline-offset: 2px; }
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
