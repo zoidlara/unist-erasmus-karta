@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="hr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>html,body{margin:0}</style>
+<title>Erasmus+ veze UNIST-a</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+  /* Layout: one reading column; on wide screens a sticky "route" rail on the left lists the sections as stations of one line */
+  :root {
+    --paper: #e8e4da;
+    --surface: #f4f1ea;
+    --ink: #14213d;
+    --muted: #59606e;
+    --rule: rgba(20, 33, 61, 0.16);
+    --blue: #0b5faa;
+    --orange: #f05a28;
+    --l1: #0b5faa; --l2: #4f86bf; --l3: #a9cbe6; --l4: #3fb27f; --l5: #c8b99a; --l6: #f06fa8;
+    --shadow: 0 1px 2px rgba(20, 33, 61, 0.08), 0 8px 24px rgba(20, 33, 61, 0.08);
+    --display: 'Archivo', 'Arial Black', system-ui, sans-serif;
+    --text: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f1626; --surface: #18233a; --ink: #ece8df; --muted: #a4abba;
+      --rule: rgba(236, 232, 223, 0.16); --blue: #7fb2ea; --orange: #ff7a4d;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.3);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f1626; --surface: #18233a; --ink: #ece8df; --muted: #a4abba;
+    --rule: rgba(236, 232, 223, 0.16); --blue: #7fb2ea; --orange: #ff7a4d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.3);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 17px/1.55 var(--text);
+    -webkit-font-smoothing: antialiased;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  a { color: var(--blue); }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+  h1, h2, h3 { text-wrap: balance; margin: 0; }
+  p { margin: 0; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 56px; padding-block: 56px 72px; }
+
+  /* route rail */
+  .rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 32px); align-self: start; }
+  .rail ol { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 22px; }
+  .rail ol::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 5px; border-radius: 3px; background: linear-gradient(var(--l1), var(--l2), var(--l4), var(--l6)); }
+  .rail a { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 14.5px; }
+  .rail a::before { content: ""; flex: 0 0 auto; width: 19px; height: 19px; border-radius: 50%; background: var(--paper); border: 3px solid var(--ink); position: relative; z-index: 1; }
+  .rail a:hover { color: var(--blue); }
+  .rail a:hover::before { border-color: var(--blue); }
+  .rail .meta { margin-top: 28px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+  main { min-width: 0; display: grid; gap: 88px; }
+  section { display: grid; gap: 24px; scroll-margin-top: 24px; }
+  .eyebrow { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  h2 { font: 800 clamp(26px, 3.4vw, 36px)/1.08 var(--display); font-stretch: 125%; letter-spacing: -0.01em; }
+  h3 { font: 750 20px/1.2 var(--display); font-stretch: 112%; }
+  .lead { font-size: 19px; max-width: 64ch; color: var(--ink); }
+  .body { max-width: 66ch; color: var(--muted); }
+
+  /* hero */
+  .hero { display: grid; gap: 22px; }
+  .hero h1 { font: 850 clamp(36px, 6vw, 68px)/0.98 var(--display); font-stretch: 125%; letter-spacing: -0.02em; }
+  .hero svg { width: 100%; max-width: 560px; height: auto; display: block; }
+  .demo { display: inline-flex; gap: 10px; align-items: baseline; flex-wrap: wrap; padding: 10px 14px; border-radius: 10px; background: color-mix(in srgb, var(--orange) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--orange) 35%, transparent); font-size: 15px; max-width: 64ch; }
+  .demo b { color: var(--orange); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+
+  /* animations (4:5 SVG, from the earlier "Erasmus+ mobilnost osoblja" sketch) */
+  .anims { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 20px; }
+  .anim { margin: 0; display: grid; gap: 10px; align-content: start; }
+  .anim svg { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 10px; box-shadow: var(--shadow); background: #e9e4da; }
+  .anim figcaption { display: grid; gap: 6px; font-size: 14.5px; color: var(--muted); }
+  .anim-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .anim-head h3 { font-size: 17px; font-stretch: 110%; color: var(--ink); }
+  .replay { font: 600 13.5px/1 var(--text); padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer; flex: 0 0 auto; }
+  .replay:hover { border-color: var(--blue); color: var(--blue); }
+  @media (max-width: 1000px) { .anims { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .anims { grid-template-columns: minmax(0, 1fr); } }
+  /* videos */
+  .videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  figure { margin: 0; display: grid; gap: 12px; align-content: start; }
+  video, .shot img { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); }
+  video { aspect-ratio: 4 / 5; object-fit: cover; }
+  figcaption { display: grid; gap: 4px; font-size: 15px; color: var(--muted); }
+  figcaption strong { color: var(--ink); font-size: 16.5px; }
+  .tag { justify-self: start; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; padding: 2px 9px; border-radius: 999px; border: 1.5px solid currentColor; color: var(--muted); }
+  .tag.built { color: var(--l4); }
+
+  /* idea blocks */
+  .idea { display: grid; gap: 22px; padding: 28px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); }
+  .idea-head { display: grid; gap: 10px; }
+  .line-chip { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .line-chip i { width: 26px; height: 5px; border-radius: 3px; display: inline-block; }
+  .shots { display: grid; grid-template-columns: 1.6fr 1fr; gap: 14px; }
+  .shots .stack { display: grid; gap: 14px; align-content: start; }
+  .shot { margin: 0; display: grid; gap: 6px; font-size: 13px; color: var(--muted); }
+  .shot.tall img { aspect-ratio: auto; max-height: 420px; object-fit: cover; object-position: top; }
+  .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; margin: 0; padding: 0; list-style: none; }
+  .features li { padding-left: 22px; position: relative; font-size: 15.5px; }
+  .features li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 10px; height: 10px; border-radius: 50%; border: 2.5px solid var(--ink); background: var(--surface); }
+  .try { font-size: 15px; color: var(--muted); max-width: 70ch; }
+  .try b { color: var(--ink); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { font: 650 15px/1 var(--text); display: inline-flex; align-items: center; gap: 10px; padding: 13px 18px; border-radius: 999px; border: 0; cursor: pointer; background: var(--ink); color: var(--paper); text-decoration: none; }
+  .btn:hover { background: var(--blue); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
+  .btn svg { width: 16px; height: 16px; flex: 0 0 auto; }
+
+  /* comparison */
+  .table-wrap { overflow-x: auto; border-radius: 14px; box-shadow: var(--shadow); background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 15px; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  thead th { font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  tbody th { font-weight: 650; width: 22%; }
+  tr:last-child th, tr:last-child td { border-bottom: 0; }
+
+  /* embed + asks */
+  .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .note { padding: 20px 22px; border-radius: 14px; border: 1px solid var(--rule); display: grid; gap: 8px; align-content: start; }
+  .note p { color: var(--muted); font-size: 15.5px; }
+  code { font: 500 14px/1.4 ui-monospace, 'SF Mono', Menlo, monospace; background: color-mix(in srgb, var(--ink) 8%, transparent); padding: 1px 6px; border-radius: 5px; overflow-wrap: anywhere; }
+  .asks { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .asks li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 14px; align-items: start; }
+  .asks li::before { content: ""; width: 16px; height: 16px; margin-top: 4px; border-radius: 4px; border: 2px solid var(--ink); }
+  .asks b { display: block; }
+  .asks span { color: var(--muted); font-size: 15.5px; }
+  .agreed { display: grid; gap: 10px; padding: 18px 22px; border-radius: 14px; background: color-mix(in srgb, var(--l4) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--l4) 40%, transparent); }
+  .agreed h3 { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-stretch: 100%; color: var(--l4); }
+  .agreed ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .agreed li { padding-left: 28px; position: relative; font-size: 15.5px; color: var(--muted); }
+  .agreed li b { color: var(--ink); }
+  .agreed li::before { content: ""; position: absolute; left: 2px; top: 0.3em; width: 14px; height: 8px; border-left: 3px solid var(--l4); border-bottom: 3px solid var(--l4); transform: rotate(-45deg); }
+  footer { border-top: 1px solid var(--rule); padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 14px; }
+
+  /* full-screen prototype viewer */
+  .viewer { position: fixed; inset: 0; z-index: 50; background: var(--paper); display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .viewer[hidden] { display: none !important; }
+  .vbar { display: flex; align-items: center; gap: 12px; padding: calc(env(safe-area-inset-top, 0px) + 8px) max(12px, env(safe-area-inset-right, 0px)) 8px max(12px, env(safe-area-inset-left, 0px)); background: var(--ink); color: var(--paper); }
+  .vbar .vtitle { font-weight: 700; font-size: 15px; flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .vbar a, .vbar button { font: 600 14px/1 var(--text); color: var(--paper); background: transparent; border: 1.5px solid color-mix(in srgb, var(--paper) 40%, transparent); border-radius: 999px; padding: 8px 12px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .vbar button.close { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .viewer iframe { width: 100%; height: 100%; border: 0; display: block; background: #e8e4da; }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 32px 56px; }
+    .rail { display: none; }
+    main { gap: 64px; }
+    .shots { grid-template-columns: minmax(0, 1fr); }
+    .shot.tall { display: none; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 16px; }
+    .videos, .features, .cols { grid-template-columns: minmax(0, 1fr); }
+    .idea { padding: 18px; }
+    .lead { font-size: 17.5px; }
+    .vbar .newtab { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<div class="wrap">
+  <nav class="rail" aria-label="Sadržaj prezentacije">
+    <ol>
+      <li><a href="#polaziste">Polazište</a></li>
+      <li><a href="#linije">Ideja 2 · Linije</a></li>
+      <li><a href="#letovi">Ideja 3 · Letovi</a></li>
+      <li><a href="#usporedba">Usporedba</a></li>
+      <li><a href="#ugradnja">Ugradnja</a></li>
+      <li><a href="#koraci">Sljedeći koraci</a></li>
+    </ol>
+    <p class="meta">Prijedlog za Sveučilište u Splitu<br>Studeni 2026 · radna verzija</p>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Prijedlog za Sveučilište u Splitu · interaktivna vizualizacija za unist.hr</p>
+      <h1>Erasmus+ veze Sveučilišta u Splitu</h1>
+      <svg viewBox="0 0 560 120" role="img" aria-label="Linije koje izlaze iz Splita prema regijama">
+        <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 54 H70 L110 14 H540" stroke="var(--l1)"/>
+          <path d="M40 60 H76 L102 34 H470" stroke="var(--l2)"/>
+          <path d="M40 66 H82 L94 54 H380" stroke="var(--l3)"/>
+          <path d="M40 72 H82 L96 86 H500" stroke="var(--l4)"/>
+          <path d="M40 78 H76 L104 106 H430" stroke="var(--l6)"/>
+        </g>
+        <g stroke="var(--ink)" stroke-width="2.5" fill="#fff">
+          <circle cx="170" cy="14" r="6"/><circle cx="260" cy="14" r="5"/><circle cx="360" cy="14" r="5"/>
+          <circle cx="160" cy="34" r="5"/><circle cx="250" cy="34" r="4.5"/>
+          <circle cx="150" cy="54" r="4.5"/><circle cx="250" cy="54" r="4.5"/>
+          <circle cx="160" cy="86" r="4.5"/><circle cx="270" cy="86" r="4.5"/>
+          <circle cx="190" cy="106" r="5" fill="var(--orange)"/><circle cx="300" cy="106" r="4.5" fill="var(--orange)"/>
+        </g>
+        <circle cx="36" cy="66" r="24" fill="var(--paper)" stroke="var(--ink)" stroke-width="6"/>
+      </svg>
+      <p class="lead">Interaktivna karta partnerskih sveučilišta i mobilnosti, koja se ugrađuje u postojeće stranice unist.hr. Pokazujemo šest animiranih primjera od kojih smo krenuli i dva radna prototipa koja možete isprobati odmah, na računalu ili mobitelu.</p>
+      <p class="demo"><b>Demo podaci</b> <span>Sveučilišta i gradovi su stvarni, a sporazumi i brojke mobilnosti su izmišljeni dok ne stignu pravi podaci.</span></p>
+    </header>
+
+    <section id="polaziste" aria-labelledby="h-polaziste">
+      <p class="eyebrow">Polazište</p>
+      <h2 id="h-polaziste">Šest animiranih primjera</h2>
+      <p class="body">Kratke animacije o mobilnosti osoblja 2021–2024, svaka formata 4:5, za web i društvene mreže. Iz njih smo preuzeli vizualni jezik (boje, pismo, regije kao linije) i razvili ga u alate koje posjetitelj sam istražuje. Animacije se vrte kad su na zaslonu; podaci u njima su primjer.</p>
+      <div class="anims" id="anim-grid" aria-live="off"></div>
+    </section>
+
+    <section id="linije" aria-labelledby="h-linije">
+      <div class="idea">
+        <div class="idea-head">
+          <span class="line-chip"><i style="background:var(--l1)"></i>Ideja 2 · prototip</span>
+          <h2 id="h-linije">Linije iz Splita</h2>
+          <p class="body">Animacija iz videa postaje interaktivna karta. Linije se iscrtaju iz Splita, a posjetitelj bira fakultet, ulazi u državu i otvara karticu sveučilišta. Dvije verzije: <b>sporazumi</b> (gdje se može ići) i <b>mobilnost po godinama 2021–2024</b> (koliko je ljudi otišlo).</p>
+        </div>
+        <div class="shots">
+          <figure class="shot"><img src="img/linije-split.jpg" alt="Karta Linije iz Splita: šest regionalnih linija s državama kao stanicama i popisom fakulteta lijevo od Splita" loading="lazy">Početni prikaz: regije su linije, države stanice, lijevo popis fakulteta.</figure>
+          <div class="stack">
+            <figure class="shot"><img src="img/linije-italija-kartica.jpg" alt="Prikaz Italije: linije su fakulteti, stanice talijanska sveučilišta, otvorena kartica Sveučilišta u Bologni" loading="lazy">Država: jedna linija po fakultetu, kartica sveučilišta.</figure>
+            <figure class="shot"><img src="img/linije-godine-fesb.jpg" alt="Mobilnost po godinama: odabrana 2023. i filter FESB" loading="lazy">Mobilnost po godinama: 2023., filter FESB.</figure>
+          </div>
+        </div>
+        <ul class="features">
+          <li>Odabir fakulteta filtrira kartu na mjestu, bez skakanja.</li>
+          <li>Klik na državu vozi kameru duž linije i otvara njezina sveučilišta.</li>
+          <li>Kartica: fakulteti, područja (ISCED), razine, mjesta, trajanje, valjanost.</li>
+          <li>Godine 2021–2024 s gumbom za reprodukciju, kao u videu.</li>
+          <li>Pretraga bez dijakritika („lodz” nalazi Łódź), tipkovnica, mobitel.</li>
+          <li>Poveznica se može podijeliti: adresa pamti fakultet, državu i godinu.</li>
+        </ul>
+        <p class="try"><b>Isprobajte:</b> u popisu lijevo kliknite <b>FESB</b>, zatim stanicu <b>Italija</b>, pa sveučilište <b>Bologna</b>. U verziji s godinama pritisnite <b>▶</b>.</p>
+        <div class="actions">
+          <button class="btn" type="button" data-open="idea2/index.html" data-title="Ideja 2 · Linije iz Splita: sporazumi">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.6-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+            Otvori: sporazumi
+          </button>
+          <button class="btn ghost" type="button" data-open="idea2/godine.html" data-title="Ideja 2 · Linije iz Splita: mobilnost 2021–2024">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.6-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+            Otvori: mobilnost po godinama
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="letovi" aria-labelledby="h-letovi">
+      <div class="idea">
+        <div class="idea-head">
+          <span class="line-chip"><i style="background:var(--l6)"></i>Ideja 3 · prototip</span>
+          <h2 id="h-letovi">Letovi iz Splita</h2>
+          <p class="body">Geografska karta u stilu karte ruta zrakoplovne kompanije. Split je zračna luka, a rute prema europskim gradovima granaju se kao rijeke. Desno je ploča polazaka s fakultetima kao filterom. Udaljenost i smjer su stvarni, pa karta djeluje kao putovanje.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot"><img src="img/letovi-split.jpg" alt="Karta Letovi iz Splita: rute iz Splita prema Europi, ploča s fakultetima desno" loading="lazy">Početni prikaz: rute po državama, ploča polazaka sa sastavnicama.</figure>
+          <div class="stack">
+            <figure class="shot"><img src="img/letovi-madrid.jpg" alt="Kartica odredišta Madrid: ukrcajna karta Split–Madrid i dijagram koji fakulteti vode prema kojim sveučilištima" loading="lazy">Odredište kao ukrcajna karta, s dijagramom fakultet → sveučilište.</figure>
+            <figure class="shot tall"><img src="img/letovi-mobitel.jpg" alt="Letovi iz Splita na mobitelu, s pločom na dnu ekrana" loading="lazy">Na mobitelu ploča klizi s dna.</figure>
+          </div>
+        </div>
+        <ul class="features">
+          <li>Rute se iscrtaju iz Splita: deblo, račvanje, grane do grada.</li>
+          <li>Odabir jedne ili više sastavnica, brojači se odmah ažuriraju.</li>
+          <li>Odredišta izvan Europe (SAD, Japan…) kao oznake na rubu karte.</li>
+          <li>Kartica odredišta: sveučilišta, sporazumi, udaljenost u km.</li>
+          <li>Pretraga gradova, sveučilišta, država i sastavnica.</li>
+          <li>Prekidač „Po državama / Izravno” za usporedbu dvaju prikaza ruta.</li>
+        </ul>
+        <p class="try"><b>Isprobajte:</b> u ploči odaberite <b>FESB</b> i <b>EFST</b>, kliknite točku <b>Madrid</b>, pa oznaku <b>Japan</b> na rubu karte.</p>
+        <div class="actions">
+          <button class="btn" type="button" data-open="idea3/index.html" data-title="Ideja 3 · Letovi iz Splita">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.6-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+            Otvori prototip
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="usporedba" aria-labelledby="h-usporedba">
+      <p class="eyebrow">Usporedba</p>
+      <h2 id="h-usporedba">Dvije ideje, ista namjena</h2>
+      <p class="body">Obje koriste iste podatke i isti vizualni jezik, pa ih se može objaviti i zajedno, s prekidačem između prikaza.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col"></th><th scope="col">Ideja 2 · Linije</th><th scope="col">Ideja 3 · Letovi</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Prikaz</th><td>Shematski, kao plan podzemne; geografija pojednostavljena</td><td>Geografski: stvarna karta, udaljenosti i smjerovi</td></tr>
+            <tr><th scope="row">Najjače u</th><td>Pregled po regijama i državama na prvi pogled</td><td>Osjećaj putovanja; gradovi s više sveučilišta</td></tr>
+            <tr><th scope="row">Fakulteti</th><td>Popis uz Split, jedan fakultet kao filter</td><td>Ploča desno, više sastavnica odjednom</td></tr>
+            <tr><th scope="row">Detalji</th><td>Kartica sveučilišta s poljima studija i mjestima</td><td>Kartica grada s dijagramom fakultet → sveučilište</td></tr>
+            <tr><th scope="row">Godine</th><td>Da, zasebna verzija 2021–2024 s reprodukcijom</td><td>Još ne (moguće istim podacima)</td></tr>
+            <tr><th scope="row">Mobitel</th><td>Vodoravno pomicanje, kartica s dna</td><td>Ploča s dna u tri visine</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ugradnja" aria-labelledby="h-ugradnja">
+      <p class="eyebrow">Ugradnja</p>
+      <h2 id="h-ugradnja">Kako dolazi na unist.hr</h2>
+      <div class="cols">
+        <div class="note">
+          <h3>Jedan element na stranici</h3>
+          <p>Urednik u stranicu umetne <code>&lt;erasmus-map&gt;</code> i jednu skriptu. Karta je izolirana od stilova stranice i ne ovisi o CMS-u. Ako uređivač ne dopušta skripte, ista karta radi i kao iframe.</p>
+        </div>
+        <div class="note">
+          <h3>Lagano i bez kolačića</h3>
+          <p>Oko 60–70 KB koda i jedna datoteka s podacima. Nema kolačića ni vanjskih servisa, pa postojeći pristanak na kolačiće ostaje isti. Hrvatski i engleski od početka, u službenom pismu i bojama UNIST-a.</p>
+        </div>
+        <div class="note">
+          <h3>Podaci jednom godišnje</h3>
+          <p>Popis sporazuma iz ureda za međunarodnu suradnju (npr. Excel) jednom se pretvori u datoteku podataka. Za novu akademsku godinu zamijeni se samo ta datoteka.</p>
+        </div>
+        <div class="note">
+          <h3>Pristupačnost</h3>
+          <p>Stanice i gradovi rade tipkovnicom i čitačem zaslona, a boja nikad nije jedini znak. Animacije poštuju postavku smanjenog kretanja.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="koraci" aria-labelledby="h-koraci">
+      <p class="eyebrow">Sljedeći koraci</p>
+      <h2 id="h-koraci">Što trebamo od vas</h2>
+      <div class="agreed">
+        <h3>Dogovoreno</h3>
+        <ul>
+          <li><b>Hrvatski i engleski od početka.</b> Karta, kartice i pretraga bit će na oba jezika, s prebacivanjem jezika na karti ili prema jeziku stranice unist.hr.</li>
+          <li><b>Službeni fontovi i boje UNIST-a.</b> Prototipovi zasad koriste privremeno pismo i boje preuzete iz animacija; zamijenit ćemo ih službenima.</li>
+        </ul>
+      </div>
+      <ul class="asks">
+        <li><p><b>Smjer</b><span>Ideja 2, ideja 3 ili obje s prekidačem između prikaza.</span></p></li>
+        <li><p><b>Popis sporazuma</b><span>Partner, Erasmus kod, država, područje (ISCED), razina, broj mjesta, trajanje i valjanost, a najvažnije: koja sastavnica UNIST-a drži svaki sporazum.</span></p></li>
+        <li><p><b>Mobilnosti po godinama</b><span>Kalendarske ili akademske godine, odlazne ili i dolazne, studenti i osoblje zajedno ili odvojeno.</span></p></li>
+        <li><p><b>Mjesto na stranici</b><span>Na kojoj stranici unist.hr će biti karta, koliko je široko područje sadržaja i tko postavlja datoteke.</span></p></li>
+        <li><p><b>Materijali za brend</b><span>Datoteke službenih fontova (web verzije i licenca za ugradnju na stranicu) i priručnik vizualnog identiteta s bojama UNIST-a.</span></p></li>
+        <li><p><b>Engleski nazivi</b><span>Službeni engleski nazivi sastavnica i tekstovi koje ured već koristi, da se prijevod poklapa s ostatkom stranice.</span></p></li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Radna verzija za prezentaciju · studeni 2026</span>
+      <span>Prototipovi koriste izmišljene podatke</span>
+    </footer>
+  </main>
+</div>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vtitle" hidden>
+  <div class="vbar">
+    <button class="close" type="button" id="vclose">← Natrag na prezentaciju</button>
+    <span class="vtitle" id="vtitle"></span>
+    <a class="newtab" id="vnew" href="#" target="_blank" rel="noopener">Otvori zasebno ↗</a>
+  </div>
+  <iframe id="vframe" title="Prototip" allow="fullscreen"></iframe>
+</div>
+
+<script>
+  (() => {
+    const viewer = document.getElementById('viewer');
+    const frame = document.getElementById('vframe');
+    const title = document.getElementById('vtitle');
+    const newTab = document.getElementById('vnew');
+    let opener = null;
+
+    function open(src, label, from) {
+      opener = from || null;
+      title.textContent = label;
+      newTab.href = src;
+      frame.src = src;
+      viewer.hidden = false;
+      document.body.style.overflow = 'hidden';
+      document.getElementById('vclose').focus();
+    }
+    function close() {
+      viewer.hidden = true;
+      frame.src = 'about:blank';
+      document.body.style.overflow = '';
+      if (opener) opener.focus();
+    }
+    document.querySelectorAll('[data-open]').forEach((b) =>
+      b.addEventListener('click', () => open(b.dataset.open, b.dataset.title, b)),
+    );
+    document.getElementById('vclose').addEventListener('click', close);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !viewer.hidden) close();
+    });
+  })();
+</script>
+<script>
+
+{
+let sd=20211;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+const REG={med:['Mediteran','#1d9bb0','#8fd3dc'],cen:['Srednja Europa','#1f3f94','#7f97d6'],zap:['Zapadna Europa','#5b7fd6','#b3c5f0'],sje:['Sjever i Baltik','#3fb7a2','#a7e2d6'],jug:['Jugoistok i istok','#e0703f','#f4b896'],svi:['Ostatak svijeta','#f0a92b','#f8d68f']};
+const RK=Object.keys(REG);
+const C=[
+['Italija',41.9,12.5,1,'med',9,['Università di Bologna','Sapienza Università di Roma','Università di Padova','Politecnico di Milano']],
+['Španjolska',40.4,-3.7,1,'med',8,['Universidad de Granada','Universitat de València','Universidad Complutense de Madrid']],
+['Portugal',38.7,-9.1,1,'med',5,['Universidade de Lisboa','Universidade do Porto']],
+['Grčka',37.98,23.7,1,'med',4,['Aristotle University of Thessaloniki','University of Athens']],
+['Malta',35.9,14.5,1,'med',2,['University of Malta']],
+['Cipar',35.17,33.36,1,'med',1,['University of Cyprus']],
+['Slovenija',46.05,14.5,1,'cen',7,['Univerza v Ljubljani','Univerza v Mariboru','Univerza na Primorskem']],
+['Austrija',48.2,16.4,1,'cen',6,['Universität Wien','TU Graz','Universität Innsbruck']],
+['Njemačka',52.5,13.4,1,'cen',7,['Humboldt-Universität zu Berlin','LMU München','Universität Leipzig']],
+['Poljska',50.06,19.9,1,'cen',6,['Uniwersytet Jagielloński','Politechnika Warszawska','Uniwersytet Wrocławski']],
+['Češka',50.1,14.4,1,'cen',5,['Univerzita Karlova','Masarykova univerzita']],
+['Slovačka',48.15,17.1,1,'cen',2,['Univerzita Komenského']],
+['Mađarska',47.5,19.04,1,'cen',3,['ELTE Budapest','Szegedi Tudományegyetem']],
+['Francuska',48.85,2.35,1,'zap',5,['Sorbonne Université','Université de Bordeaux','Aix-Marseille Université']],
+['Belgija',50.85,4.35,1,'zap',3,['KU Leuven','Université libre de Bruxelles']],
+['Nizozemska',52.37,4.9,1,'zap',3,['Universiteit Utrecht','Rijksuniversiteit Groningen']],
+['Irska',53.35,-6.26,1,'zap',2,['University College Dublin']],
+['Finska',60.17,24.94,1,'sje',3,['University of Helsinki','Tampere University']],
+['Švedska',59.33,18.07,1,'sje',2,['Lund University']],
+['Danska',55.68,12.57,1,'sje',1,['Aarhus University']],
+['Litva',54.69,25.28,1,'sje',3,['Vilnius University','Kaunas University of Technology']],
+['Latvija',56.95,24.1,1,'sje',1,['University of Latvia']],
+['Estonija',59.44,24.75,1,'sje',1,['University of Tartu']],
+['Rumunjska',44.43,26.1,1,'jug',3,['Universitatea Babeș-Bolyai','Universitatea din București']],
+['Bugarska',42.7,23.32,1,'jug',2,['Sofijsko sveučilište Sv. Kliment Ohridski']],
+['BiH',43.34,17.81,0,'jug',5,['Sveučilište u Mostaru','Univerzitet u Sarajevu']],
+['Srbija',44.8,20.46,0,'jug',3,['Univerzitet u Beogradu','Univerzitet u Novom Sadu']],
+['Crna Gora',42.44,19.26,0,'jug',2,['Univerzitet Crne Gore']],
+['Sj. Makedonija',42.0,21.43,0,'jug',1,['Univerzitet Sv. Kiril i Metodij']],
+['Albanija',41.33,19.82,0,'jug',1,['University of Tirana']],
+['Turska',41.0,28.98,0,'jug',4,['Istanbul University','Ege University','Hacettepe University']],
+['Ukrajina',49.84,24.03,0,'jug',1,['Lviv Polytechnic']],
+['Gruzija',41.7,44.8,0,'jug',1,['Tbilisi State University']],
+['Norveška',59.9,10.75,0,'sje',2,['University of Bergen','NTNU']],
+['Island',64.15,-21.94,0,'sje',1,['University of Iceland']],
+['UK',51.5,-0.13,0,'zap',2,['University of Edinburgh','University of Leeds']],
+['Švicarska',47.37,8.54,0,'cen',1,['Universität Zürich']],
+['SAD',40.7,-74.0,0,'svi',2,['University of Pittsburgh','Arizona State University']],
+['Kanada',43.65,-79.38,0,'svi',1,['University of Toronto']],
+['Japan',35.68,139.7,0,'svi',1,['University of Tsukuba']],
+['J. Koreja',37.57,126.98,0,'svi',1,['Hanyang University']],
+['Kina',31.23,121.47,0,'svi',1,['Tongji University']],
+['Australija',-33.87,151.2,0,'svi',1,['University of Sydney']],
+['Maroko',34.0,-6.8,0,'svi',1,['Mohammed V University']],
+['Jordan',31.95,35.93,0,'svi',1,['University of Jordan']]
+].map(([n,la,lo,eu,r,w,ins],i)=>({n,la,lo,eu,r,w,ins,i}));
+const FAC=['FESB','EFST','FFST','PMFST','MEFST','KTF','PFST','UMAS','KIFST','FGAG','KBF','PFST Pomorski'];
+const TOT={2021:98,2022:142,2023:171,2024:186};
+const D=[];
+for(const y of [2021,2022,2023,2024]){
+  const ws=C.map(c=>c.w*(c.eu?1:1+.2*(y-2021)));const sum=ws.reduce((a,b)=>a+b,0);
+  for(let k=0;k<TOT[y];k++){
+    let v=rnd()*sum,ci=0;while(v>ws[ci]){v-=ws[ci];ci++}
+    const c=C[ci];const ii=Math.min(c.ins.length-1,Math.floor(rnd()**1.6*c.ins.length));
+    D.push({y,t:rnd()<.42?'SDA':'STT',c:ci,i:c.ins[ii],f:FAC[Math.floor(rnd()**1.3*FAC.length)],j:rnd()});
+  }
+}
+const YR=[2021,2022,2023,2024];
+const cs=C.map(c=>{const L=D.filter(d=>d.c==c.i);return{...c,tot:L.length,s:L.filter(d=>d.t=='SDA').length,t:L.filter(d=>d.t=='STT').length,yv:YR.map(y=>L.filter(d=>d.y==y).length)}}).filter(c=>c.tot).sort((a,b)=>b.tot-a.tot);
+const T=D.length,YT=YR.map(y=>D.filter(d=>d.y==y).length),YE=YR.map(y=>D.filter(d=>d.y==y&&C[d.c].eu).length);
+const geo=c=>{const r=x=>x*Math.PI/180,p1=r(43.508),p2=r(c.la),dl=r(c.lo-16.44);const a=Math.sin((p2-p1)/2)**2+Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)**2;return{d:2*6371*Math.asin(Math.sqrt(a)),b:Math.atan2(Math.sin(dl)*Math.cos(p2),Math.cos(p1)*Math.sin(p2)-Math.sin(p1)*Math.cos(p2)*Math.cos(dl))}};
+cs.forEach(c=>Object.assign(c,geo(c)));
+const U='font-family="Unbounded,sans-serif"';
+let s2=777;const R2=()=>(s2=s2*16807%2147483647)/2147483647;
+const col=c=>REG[c.r][1],lite=c=>REG[c.r][2];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const B='#0061AF',S='#E9E4DA',O='#FF541E',PE='#FFCDBD',K='#111a2b',LB='#4C90C2',SA='#C2B59B',W='#fff';
+const DF='font-family="Archivo,sans-serif" font-stretch="125%"',TF='font-family="Hanken Grotesk,sans-serif"';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ea=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,eo=x=>1-Math.pow(1-x,3),lin=x=>x,bk=x=>1+2.70158*Math.pow(x-1,3)+1.70158*Math.pow(x-1,2);
+const sg=(t,a,b,e=ea)=>e(cl((t-a)/(b-a))),lp=(a,b,p)=>a+(b-a)*p,f1=x=>x.toFixed(1);
+const fade=(r,t,d)=>r.setAttribute('opacity',(1-sg(t,d-.6,d)).toFixed(3));
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mixc=(a,b,p)=>{const A=hx(a),Bc=hx(b);return`rgb(${A.map((v,i)=>Math.round(lp(v,Bc[i],p))).join(',')})`};
+const hdr=(t,ink,sub)=>`<text x="40" y="60" ${TF} font-size="17" font-weight="500" fill="${ink}" opacity=".75">Erasmus+ mobilnost osoblja · Sveučilište u Splitu · 2021–2024</text><text x="40" y="114" ${DF} font-weight="800" font-size="44" fill="${ink}">${t}</text>${sub?`<text x="40" y="146" ${TF} font-size="18" fill="${ink}" opacity=".8">${sub}</text>`:''}`;
+const foot=(ink,a,b,dot)=>`<line x1="40" x2="760" y1="952" y2="952" stroke="${ink}" stroke-opacity=".3"/>${dot?`<circle cx="47" cy="974" r="6" fill="${a}" stroke="${ink}" stroke-width="2"/><circle cx="115" cy="974" r="6" fill="${b}"/>`:`<rect x="40" y="967" width="14" height="14" fill="${a}"/><rect x="108" y="967" width="14" height="14" fill="${b}"/>`}<text x="62" y="979" ${TF} font-size="15" fill="${ink}">EU</text><text x="130" y="979" ${TF} font-size="15" fill="${ink}">izvan EU</text><text x="760" y="979" ${TF} font-size="15" font-weight="700" fill="${ink}" text-anchor="end">unist.hr</text>`;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),cut=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
+const insOf=c=>{const o={};D.filter(d=>d.c==c.i).forEach(d=>o[d.i]=(o[d.i]||0)+1);return Object.entries(o).sort((a,b)=>b[1]-a[1])};
+const deg=c=>((c.b*180/Math.PI)+360)%360,rf=d=>Math.log(1+d/110)/Math.log(1+17200/110);
+const TE=D.filter(d=>C[d.c].eu).length,INS=new Set(D.map(d=>d.i)).size;
+const qa=(s,q)=>[...s.querySelectorAll(q)];
+const PC=[];
+
+/* 1 TIPOGRAFIJA */
+PC.push({t:'Tipografija se slaže',d:'Imena država pojavljuju se redom od najčešćeg odredišta prema najrjeđem, a brojevi uz njih odbrojavaju do konačne vrijednosti. Plakat se sam slaže pred gledateljem.',dur:10,still:8,
+build(s){let h=`<rect width="800" height="1000" fill="${B}"/>`+hdr('Kamo putuje UNIST',W,`${T} mobilnosti osoblja u ${cs.length} država`)+foot(W,W,PE)+'<g class="root">';
+  const XW=720,YH=752;const lay=sc=>{const rows=[];let row=[],w=0;for(const c of cs){const fs=(11+Math.sqrt(c.tot)*5.4)*sc,nw=c.n.toUpperCase().length*fs*.74,ww=nw+Math.max(13,fs*.3)*String(c.tot).length*.7+14;if(w+ww>XW&&row.length){rows.push({row,w});row=[];w=0}row.push({c,fs,nw,ww});w+=ww}rows.push({row,w,last:1});return rows};
+  let sc=2.4,rows;for(;sc>.5;sc-=.02){rows=lay(sc);if(rows.reduce((a,r)=>a+Math.max(...r.row.map(o=>o.fs))*1.02,0)<=YH)break}
+  let y=176;const tot=[];for(const r of rows){const mh=Math.max(...r.row.map(o=>o.fs));y+=mh*.86;const ex=r.last?0:(XW-r.w)/Math.max(1,r.row.length-1);let x=40;
+    for(const o of r.row){const c=o.c;tot.push(c.tot);h+=`<g class="w" opacity="0"><text x="${f1(x)}" y="${f1(y)}" ${DF} font-weight="800" font-size="${f1(o.fs)}" fill="${c.eu?W:PE}" textLength="${f1(o.nw)}" lengthAdjust="spacingAndGlyphs">${c.n.toUpperCase()}</text><text class="n" x="${f1(x+o.nw+3)}" y="${f1(y-o.fs*.52)}" ${TF} font-size="${f1(Math.max(13,o.fs*.3))}" font-weight="600" fill="#A4CDE7">0</text></g>`;x+=o.ww+ex}y+=mh*.16}
+  s.innerHTML=h+'</g>';return{root:s.querySelector('.root'),w:qa(s,'.w'),n:qa(s,'.w .n'),tot}},
+frame(c,t){c.w.forEach((g,k)=>{const a=.4+k*.085,p=sg(t,a,a+.55,eo);g.setAttribute('opacity',p.toFixed(3));g.setAttribute('transform',`translate(0 ${f1((1-p)*24)})`);c.n[k].textContent=Math.round(c.tot[k]*sg(t,a+.2,a+1,eo))});fade(c.root,t,this.dur)}});
+
+/* 2 LINIJE */
+PC.push({t:'Linije se crtaju',d:'Iz Splita se redom crtaju linije za šest regija. Kako linija prolazi, pale se stanice, a to su države poredane po udaljenosti. Gledatelj prati putovanje kao na karti javnog prijevoza.',dur:10,still:8,
+build(s){const LC=[B,LB,'#A4CDE7','#42BA86',SA,'#FF69AC'];let h=`<rect width="800" height="1000" fill="${S}"/>`+hdr('Linije iz Splita',K,'Regije su linije, države su stanice')+foot(K,W,O,1)+'<g class="root">';const hub=[80,592],L=[];
+  RK.forEach((r,i)=>{const st=cs.filter(c=>c.r==r).sort((a,b)=>a.d-b.d);const sy=hub[1]+(i-2.5)*11,ty=246+i*132,x2=128+Math.abs(ty-sy),cc=LC[i];const seg=[[hub[0],sy],[128,sy],[x2,ty],[690,ty]];
+    const lens=[];let tl=0;for(let k=1;k<4;k++){const l=Math.hypot(seg[k][0]-seg[k-1][0],seg[k][1]-seg[k-1][1]);lens.push(l);tl+=l}
+    const at=d=>{for(let k=0;k<3;k++){if(d<=lens[k]){const f=d/lens[k];return[seg[k][0]+(seg[k+1][0]-seg[k][0])*f,seg[k][1]+(seg[k+1][1]-seg[k][1])*f]}d-=lens[k]}return seg[3]};
+    h+=`<path class="ln" d="M${seg.map(p=>p.join(' ')).join('L')}" fill="none" stroke="${cc}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>`;const sd0=lens[0]+lens[1]+18,info=[];
+    st.forEach((c,j)=>{const dd=sd0+(tl-sd0-4)*(st.length==1?.5:j/(st.length-1)),p=at(dd),rr=3.5+Math.sqrt(c.tot)*1.05;info.push({f:dd/tl,rr});
+      h+=`<circle class="st${i}" cx="${f1(p[0])}" cy="${f1(p[1])}" r="0" fill="${c.eu?W:O}" stroke="${cc}" stroke-width="2.5"/><text class="sl${i}" opacity="0" transform="translate(${f1(p[0]+3)} ${f1(p[1]-rr-7)}) rotate(-38)" ${TF} font-size="14" font-weight="500" fill="${K}">${c.n} <tspan font-weight="700" fill="${B}">${c.tot}</tspan></text>`});
+    h+=`<text class="rl" opacity="0" x="690" y="${ty+28}" ${TF} font-size="15" font-weight="700" fill="${K}" text-anchor="end">${REG[r][0]}</text>`;L.push({tl,info})});
+  h+=`<circle class="hub" cx="${hub[0]}" cy="${hub[1]}" r="0" fill="${S}" stroke="${K}" stroke-width="6"/><text class="hl" opacity="0" x="${hub[0]}" y="${hub[1]+54}" ${DF} font-weight="800" font-size="18" fill="${K}" text-anchor="middle">Split</text>`;
+  s.innerHTML=h+'</g>';const P=qa(s,'.ln'),RL=qa(s,'.rl');L.forEach((l,i)=>{l.p=P[i];l.p.style.strokeDasharray=l.tl;l.p.style.strokeDashoffset=l.tl;l.c=qa(s,'.st'+i);l.x=qa(s,'.sl'+i);l.rl=RL[i]});
+  return{root:s.querySelector('.root'),L,hub:s.querySelector('.hub'),hl:s.querySelector('.hl')}},
+frame(c,t){const hp=sg(t,0,.5,lin);c.hub.setAttribute('r',f1(26*Math.max(0,bk(hp))));c.hl.setAttribute('opacity',sg(t,.2,.6).toFixed(2));
+  c.L.forEach((l,i)=>{const p=sg(t,.5+i*.3,2.8+i*.3,lin);l.p.style.strokeDashoffset=l.tl*(1-p);l.info.forEach((o,j)=>{const q=cl((p*1.06-o.f)/.06);l.c[j].setAttribute('r',f1(o.rr*Math.max(0,bk(q))));l.x[j].setAttribute('opacity',q.toFixed(2))});l.rl.setAttribute('opacity',sg(t,2.8+i*.3,3.2+i*.3).toFixed(2))});fade(c.root,t,this.dur)}});
+
+/* 3 BROJAČ */
+PC.push({t:'Brojač godina',d:'Veliki broj raste godinu po godinu dok se trake za svaku natječajnu godinu pune. Na kraju se pojavljuju ključne činjenice. Jasan, brz i lako zamjenjiv format za svaku novu godinu.',dur:11,still:9.5,
+build(s){const mx=Math.max(...YT);let h=`<rect width="800" height="1000" fill="${B}"/>`+hdr('Erasmus+ u brojkama',W,'')+foot(W,W,PE)+'<g class="root">';
+  h+=`<text class="big" x="34" y="390" ${DF} font-weight="900" font-size="230" fill="${W}">0</text><text x="40" y="436" ${TF} font-size="22" font-weight="600" fill="${W}">mobilnosti osoblja, 2021–2024</text><line x1="40" x2="760" y1="466" y2="466" stroke="${W}" stroke-opacity=".5"/>`;
+  YR.forEach((y,i)=>{const yy=516+i*58;h+=`<g class="yr" opacity=".3"><text x="40" y="${yy+8}" ${DF} font-weight="800" font-size="22" fill="${W}">${y}.</text><rect class="yb" x="150" y="${yy-10}" width="0" height="22" fill="${W}"/><text class="yv" x="160" y="${yy+8}" ${DF} font-weight="800" font-size="22" fill="${W}">0</text></g>`});
+  h+=`<line x1="40" x2="760" y1="770" y2="770" stroke="${W}" stroke-opacity=".5"/>`;const F=[[cs.length,'država',''],[INS,'institucija',''],[Math.round((T-TE)/T*100),'izvan EU',' %'],[Math.round((YT[3]/YT[0]-1)*100),'rast 2021. – 2024.',' %']];
+  F.forEach(([v,l,u],k)=>{const x=40+k*184;h+=`<g class="fg" opacity="0"><text class="fv" x="${x}" y="850" ${DF} font-weight="800" font-size="46" fill="${k==2?PE:W}">0</text><text x="${x}" y="880" ${TF} font-size="16" fill="${W}" opacity=".85">${l}</text></g>`});
+  s.innerHTML=h+'</g>';return{root:s.querySelector('.root'),big:s.querySelector('.big'),yr:qa(s,'.yr'),yb:qa(s,'.yb'),yv:qa(s,'.yv'),fg:qa(s,'.fg'),fv:qa(s,'.fv'),F,mx}},
+frame(c,t){let cum=0;YR.forEach((y,i)=>{const p=sg(t,.6+i*1.1,1.5+i*1.1),w=p*YT[i]/c.mx*480;cum+=YT[i]*p;c.yb[i].setAttribute('width',f1(w));c.yv[i].setAttribute('x',f1(160+w));c.yv[i].textContent=Math.round(YT[i]*p);c.yr[i].setAttribute('opacity',t>.6+i*1.1?1:.3)});
+  c.big.textContent=Math.round(cum);c.F.forEach(([v,l,u],k)=>{const p=sg(t,5.3+k*.35,6.1+k*.35,eo);c.fg[k].setAttribute('opacity',p.toFixed(2));c.fg[k].setAttribute('transform',`translate(0 ${f1((1-p)*16)})`);c.fv[k].textContent=(k==3?'+':'')+Math.round(v*p)+u});fade(c.root,t,this.dur)}});
+
+/* 4 RADAR */
+PC.push({t:'Radar iz Splita',d:'Snop kruži oko Splita i otkriva države u stvarnom smjeru u kojem se nalaze. Duljina zrake je sažeta udaljenost, a debljina broj mobilnosti. Motiv navigacije, ali sveden i precizan.',dur:10,still:8,
+build(s){const cx=400,cy=590,R=330;let h=`<rect width="800" height="1000" fill="${B}"/>`+hdr('Radar iz Splita',W,'Smjer i udaljenost svake države, debljina je broj mobilnosti')+foot(W,W,PE)+'<g class="root">';
+  [500,2000,10000].forEach(km=>{const r=R*rf(km);h+=`<circle cx="${cx}" cy="${cy}" r="${f1(r)}" fill="none" stroke="${W}" stroke-opacity=".22"/><text x="${cx+4}" y="${f1(cy+r-6)}" ${TF} font-size="13" fill="${W}" opacity=".6">${km.toLocaleString('hr')} km</text>`});
+  h+=`<g class="sw"><path d="M${cx} ${cy}L${f1(cx+R*Math.sin(-25*Math.PI/180))} ${f1(cy-R*Math.cos(-25*Math.PI/180))}A${R} ${R} 0 0 1 ${cx} ${cy-R}Z" fill="${W}" opacity=".08"/><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy-R-6}" stroke="${W}" stroke-width="1.5"/></g>`;
+  const rays=cs.slice().sort((a,b)=>a.tot-b.tot),placed=[];rays.forEach(c=>{const r=R*rf(c.d);c._x=cx+r*Math.sin(c.b);c._y=cy-r*Math.cos(c.b);const cc=c.eu?W:PE;h+=`<line class="ry" x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy}" stroke="${cc}" stroke-width="${(.6+c.tot*.09).toFixed(2)}" stroke-linecap="round"/><circle class="rd" cx="${f1(c._x)}" cy="${f1(c._y)}" r="2.6" fill="${cc}" opacity="0"/>`});
+  const labs=[];cs.forEach((c,i)=>{if(i>26)return;const right=c._x>=cx,w=c.n.length*7.6+20,bx=[right?c._x+6:c._x-6-w,c._y-9,w,17];if(placed.some(b=>b[0]<bx[0]+bx[2]&&bx[0]<b[0]+b[2]&&b[1]<bx[1]+bx[3]&&bx[1]<b[1]+b[3])||bx[0]<8||bx[0]+w>792)return;placed.push(bx);labs.push(deg(c));
+    h+=`<text class="rlb" opacity="0" x="${f1(right?c._x+6:c._x-6)}" y="${f1(c._y+4.5)}" ${TF} font-size="13" font-weight="600" fill="${c.eu?W:PE}" text-anchor="${right?'start':'end'}">${c.n} ${c.tot}</text>`});
+  h+=`<circle cx="${cx}" cy="${cy}" r="7" fill="${W}"/><text x="${cx}" y="${cy+26}" ${DF} font-weight="800" font-size="15" fill="${W}" text-anchor="middle">Split</text>`;
+  s.innerHTML=h+'</g>';return{root:s.querySelector('.root'),sw:s.querySelector('.sw'),ry:qa(s,'.ry'),rd:qa(s,'.rd'),rl:qa(s,'.rlb'),rays:rays.map(c=>({x:c._x,y:c._y,a:deg(c)})),labs,cx,cy}},
+frame(c,t){const ang=360*sg(t,.5,5.5,lin);c.sw.setAttribute('transform',`rotate(${f1(ang)} ${c.cx} ${c.cy})`);c.sw.setAttribute('opacity',(sg(t,.2,.5)*(1-sg(t,5.5,6.2))).toFixed(2));
+  c.rays.forEach((r,i)=>{const q=eo(cl((ang-r.a)/35));c.ry[i].setAttribute('x2',f1(lp(c.cx,r.x,q)));c.ry[i].setAttribute('y2',f1(lp(c.cy,r.y,q)));c.rd[i].setAttribute('opacity',q>.98?1:0)});
+  c.labs.forEach((a,i)=>c.rl[i].setAttribute('opacity',cl((ang-a-25)/25).toFixed(2)));fade(c.root,t,this.dur)}});
+
+/* 5 PRESLAGIVANJE */
+PC.push({t:'Preslagivanje',d:'Svih 597 mobilnosti su kvadratići koji se preslažu: najprije po godinama, zatim na EU i izvan EU, pa na nastavu i osposobljavanje. Isti podaci, tri pogleda, bez ijedne nove sličice.',dur:13.4,still:3,
+build(s){let h=`<rect width="800" height="1000" fill="${W}"/>`+hdr('Svaka mobilnost',K,'')+foot(K,B,O)+`<rect x="440" y="967" width="14" height="14" fill="${K}"/><text x="460" y="979" ${TF} font-size="15" fill="${K}">SDA</text><rect x="511" y="968" width="12" height="12" fill="none" stroke="${K}" stroke-width="2"/><text x="531" y="979" ${TF} font-size="15" fill="${K}">STT</text>`;
+  const sz=15,cel=19,base=890,R=D.map((d,i)=>({eu:C[d.c].eu?1:0,t:d.t,y:d.y,j:d.j,i}));const pos=(groups,x0s,per)=>{const out=[];groups.forEach((g,gi)=>g.forEach((r,k)=>{out[r.i]=[x0s[gi]+(k%per)*cel,base-(Math.floor(k/per)+1)*cel]}));return out};
+  const by=(f,key)=>R.filter(f).sort(key);const k1=(a,b)=>b.eu-a.eu||(a.t>b.t?1:-1)||a.i-b.i,k2=(a,b)=>a.y-b.y||(a.t>b.t?1:-1)||a.i-b.i,k3=(a,b)=>b.eu-a.eu||a.y-b.y||a.i-b.i;
+  const G1=YR.map(y=>by(r=>r.y==y,k1)),L1=pos(G1,[56,236,416,596],8),L2=pos([by(r=>r.eu,k2),by(r=>!r.eu,k2)],[60,430],16),L3=pos([by(r=>r.t=='SDA',k3),by(r=>r.t=='STT',k3)],[60,430],16);
+  const ord=[];G1.forEach(g=>g.forEach(r=>ord.push(r.i)));const ap=[];ord.forEach((ri,k)=>ap[ri]=k);
+  h+='<g class="sq">'+R.map(r=>r.t=='SDA'?`<rect width="${sz}" height="${sz}" fill="${r.eu?B:O}"/>`:`<rect width="${sz-2}" height="${sz-2}" fill="none" stroke="${r.eu?B:O}" stroke-width="2"/>`).join('')+'</g>';
+  const cap=(cls,items,sub)=>`<g class="${cls}" opacity="0"><text x="40" y="146" ${TF} font-size="18" fill="${K}" opacity=".8">${sub}</text>${items.map(([x,a,b])=>`<line x1="${x}" x2="${x+(b.w||148)}" y1="${base+4}" y2="${base+4}" stroke="${K}"/><text x="${x}" y="${base+34}" ${DF} font-weight="800" font-size="20" fill="${K}">${a}</text><text x="${x+(b.w||148)}" y="${base+34}" ${TF} font-size="16" fill="${K}" text-anchor="end">${b.n}</text>`).join('')}</g>`;
+  h+=cap('c1',YR.map((y,i)=>[56+i*180,y+'.',{n:YT[i],w:148}]),'Po natječajnim godinama')+cap('c2',[[60,'EU',{n:TE,w:300}],[430,'izvan EU',{n:T-TE,w:300}]],'Unutar i izvan EU')+cap('c3',[[60,'Nastava (SDA)',{n:D.filter(d=>d.t=='SDA').length,w:300}],[430,'Osposobljavanje (STT)',{n:D.filter(d=>d.t=='STT').length,w:300}]],'Po vrsti mobilnosti');
+  s.innerHTML=h;return{q:qa(s,'.sq rect'),R,L:[L1,L2,L3],ap,c:[s.querySelector('.c1'),s.querySelector('.c2'),s.querySelector('.c3')]}},
+frame(c,t,n){const segs=[[3.6,0,1],[7,1,2],[10.4,2,0]];c.R.forEach((r,i)=>{let a=c.L[0][i],cur=0;let P=a;
+    for(const [st,f,to] of segs){const dl=c.ap[i]/597*.7,p=sg(t,st+dl,st+dl+1.1);if(t>=st){const A=c.L[f][i],Bp=c.L[to][i];P=[lp(A[0],Bp[0],p),lp(A[1],Bp[1],p)]}}
+    const o=r.t=='SDA'?0:1,el=c.q[i];el.setAttribute('x',f1(P[0]+o));el.setAttribute('y',f1(P[1]+o));const k=c.ap[i];el.setAttribute('opacity',n>0||RM?1:sg(t,.2+k*.003,.5+k*.003).toFixed(2))});
+  c.c[0].setAttribute('opacity',(1-sg(t,3.4,3.8)+sg(t,11.8,12.3)).toFixed(2));c.c[1].setAttribute('opacity',(sg(t,5,5.4)-sg(t,6.8,7.2)).toFixed(2));c.c[2].setAttribute('opacity',(sg(t,8.4,8.8)-sg(t,10.2,10.6)).toFixed(2))}});
+
+/* 6 UTRKA */
+PC.push({t:'Utrka odredišta',d:'Zbroj mobilnosti po državama raste kroz četiri godine, a trake mijenjaju poredak kako koja država prestiže drugu. Popularan format za društvene mreže, ovdje u strogom tipografskom ruhu.',dur:12,still:11,
+build(s){let h=`<rect width="800" height="1000" fill="${S}"/>`+hdr('Utrka odredišta',K,'Zbroj mobilnosti po državama, 2021–2024')+foot(K,B,O)+'<g class="root">';
+  h+=`<text class="yl" x="760" y="930" ${DF} font-weight="900" font-size="110" fill="${K}" opacity=".12" text-anchor="end">2021.</text><line x1="200" x2="200" y1="190" y2="842" stroke="${K}" stroke-opacity=".4"/>`;
+  cs.forEach(c=>{h+=`<g class="br" opacity="0"><text x="188" y="34" ${TF} font-size="17" font-weight="600" fill="${K}" text-anchor="end">${c.n}</text><rect x="200" y="10" width="0" height="34" fill="${c.eu?B:O}"/><text x="208" y="34" ${DF} font-weight="800" font-size="18" fill="${K}">0</text></g>`});
+  s.innerHTML=h+'</g>';const g=qa(s,'.br');return{root:s.querySelector('.root'),g,r:g.map(e=>e.querySelector('rect')),v:g.map(e=>e.querySelectorAll('text')[1]),yl:s.querySelector('.yl'),y:cs.map(()=>900),o:cs.map(()=>0)}},
+frame(c,t){const u=4*sg(t,.6,8.6,lin),k=Math.min(3,Math.floor(u)),fr=u-k;const val=cs.map(x=>{let v=0;for(let j=0;j<k;j++)v+=x.yv[j];return v+(u>=4?0:x.yv[k]*fr)+(u>=4?x.yv[3]:0)});
+  const order=cs.map((_,i)=>i).sort((a,b)=>val[b]-val[a]||a-b);const mxv=Math.max(1,val[order[0]]);const rank=[];order.forEach((ci,r)=>rank[ci]=r);const jump=t<.1;
+  cs.forEach((x,i)=>{const r=rank[i],ty=r<10?190+r*65:1100,to=r<10&&val[i]>0?1:0;c.y[i]=jump?ty:c.y[i]+(ty-c.y[i])*.16;c.o[i]=jump?to:c.o[i]+(to-c.o[i])*.16;const w=val[i]/mxv*480;
+    c.g[i].setAttribute('transform',`translate(0 ${f1(c.y[i])})`);c.g[i].setAttribute('opacity',c.o[i].toFixed(2));c.r[i].setAttribute('width',f1(w));c.v[i].setAttribute('x',f1(208+w));c.v[i].textContent=Math.round(val[i])});
+  c.yl.textContent=(2021+Math.min(3,Math.floor(u)))+'.';fade(c.root,t,this.dur)}});
+
+/* 7 KILOMETRI */
+PC.push({t:'Kilometri',d:'Oznaka putuje niz ravnalo od Splita prema najudaljenijim odredištima, a države se pale kako ih dosegne. Gledatelj osjeti koliko daleko osoblje putuje, od Mostara do Sydneyja.',dur:11,still:9.5,
+build(s){const y0=196,y1=930,lg=d=>Math.log(d/100)/Math.log(17500/100),Y=d=>y0+(y1-y0)*lg(Math.max(100,d)),rx=150,mx=cs[0].tot;let h=`<rect width="800" height="1000" fill="${W}"/>`+hdr('Koliko daleko idemo',K,'Udaljenost od Splita i broj mobilnosti')+foot(K,B,O)+'<g class="root">';
+  h+=`<line x1="${rx}" x2="${rx}" y1="${y0}" y2="${y1}" stroke="${K}" stroke-width="2"/>`;[100,200,500,1000,2000,5000,10000].forEach(km=>{const y=Y(km);h+=`<line x1="${rx-10}" x2="${rx}" y1="${y}" y2="${y}" stroke="${K}" stroke-width="2"/><text x="${rx-16}" y="${y+5}" ${TF} font-size="14" fill="${K}" text-anchor="end">${km.toLocaleString('hr')} km</text>`});
+  const L=cs.slice().sort((a,b)=>a.d-b.d),info=[];L.forEach((c,j)=>{const ty=Y(c.d),ly=y0+4+(y1-y0-8)*j/(L.length-1),cc=c.eu?B:O,bw=c.tot/mx*300;info.push({ty,bw});
+    h+=`<g class="kr" opacity=".12"><path d="M${rx} ${f1(ty)}L${rx+30} ${f1(ty)}L${rx+52} ${f1(ly)}H${rx+60}" fill="none" stroke="${cc}" stroke-opacity=".8"/><text x="${rx+64}" y="${f1(ly+4.5)}" ${TF} font-size="13" font-weight="600" fill="${K}">${c.n}</text><rect class="kb" x="${rx+190}" y="${f1(ly-3.5)}" width="0" height="7" fill="${cc}"/><text class="kv" x="${rx+196}" y="${f1(ly+4.5)}" ${TF} font-size="13" font-weight="700" fill="${cc}" opacity="0">${c.tot}</text></g>`});
+  h+=`<g class="mk"><line x1="40" x2="760" y1="0" y2="0" stroke="${O}" stroke-opacity=".35"/><rect x="34" y="-14" width="${rx-44}" height="28" fill="${W}"/><path d="M${rx-8} -7L${rx+2} 0L${rx-8} 7Z" fill="${O}"/><text class="mt" x="${rx-14}" y="6" ${DF} font-weight="800" font-size="16" fill="${O}" text-anchor="end">100 km</text></g>`;
+  s.innerHTML=h+'</g>';return{root:s.querySelector('.root'),g:qa(s,'.kr'),b:qa(s,'.kb'),v:qa(s,'.kv'),mk:s.querySelector('.mk'),mt:s.querySelector('.mt'),info,y0,y1,rx}},
+frame(c,t){const m=sg(t,.6,8.2,lin),ym=lp(c.y0,c.y1,m),km=100*Math.pow(175,m);c.mk.setAttribute('transform',`translate(0 ${f1(ym)})`);c.mk.setAttribute('opacity',(1-sg(t,8.4,8.9)).toFixed(2));c.mt.textContent=Math.round(km/10)*10>=1000?Math.round(km/10)*10+'':Math.round(km/10)*10+' km';
+  if(km>=1000)c.mt.textContent=(Math.round(km/10)*10).toLocaleString('hr')+' km';
+  c.info.forEach((o,i)=>{const q=cl((ym-o.ty)/24);c.g[i].setAttribute('opacity',(.12+.88*q).toFixed(2));c.b[i].setAttribute('width',f1(o.bw*eo(cl((ym-o.ty)/60))));c.v[i].setAttribute('x',f1(c.rx+196+o.bw*eo(cl((ym-o.ty)/60))));c.v[i].setAttribute('opacity',cl((ym-o.ty-40)/20).toFixed(2))});fade(c.root,t,this.dur)}});
+
+/* 8 PLOČA POLAZAKA */
+PC.push({t:'Ploča polazaka',d:'Ploča kao u luci ili zračnoj luci: slova se izmjenjuju dok se ne slože u ime države i institucije, a brojevi po godinama odbrojavaju. Tablica podataka koja izgleda živo.',dur:10,still:8.5,
+build(s){const xs=[505,570,635,700],top=196,rows=cs.slice(0,15),rh=(930-top-20)/rows.length;let h=`<rect width="800" height="1000" fill="${B}"/>`+hdr('Polasci iz Splita',W,'Najčešća odredišta i glavna partnerska institucija')+foot(W,W,PE)+'<g class="root">';
+  h+=`<text x="40" y="${top}" ${TF} font-size="14" font-weight="600" fill="#A4CDE7">Odredište</text><text x="232" y="${top}" ${TF} font-size="14" font-weight="600" fill="#A4CDE7">Institucija</text>${YR.map((y,i)=>`<text x="${xs[i]}" y="${top}" ${TF} font-size="14" font-weight="600" fill="#A4CDE7" text-anchor="end">${y}.</text>`).join('')}<text x="760" y="${top}" ${TF} font-size="14" font-weight="600" fill="#A4CDE7" text-anchor="end">Ukupno</text><line x1="40" x2="760" y1="${top+10}" y2="${top+10}" stroke="${W}" stroke-opacity=".5"/>`;
+  const R=rows.map((c,j)=>{const y=top+10+(j+1)*rh-rh*.32,cc=c.eu?W:PE;h+=`<rect x="36" y="${f1(y-rh*.62)}" width="728" height="${f1(rh*.86)}" fill="#00508f" opacity="${j%2?0:.5}"/><text class="pn" x="40" y="${f1(y)}" ${DF} font-weight="800" font-size="18" fill="${cc}"></text><text class="pi" x="232" y="${f1(y)}" ${TF} font-size="14" fill="${W}" opacity=".85"></text>${xs.map(x=>`<text class="py" x="${x}" y="${f1(y)}" ${TF} font-size="16" fill="${W}" text-anchor="end"></text>`).join('')}<text class="pt" x="760" y="${f1(y)}" ${DF} font-weight="800" font-size="18" fill="${cc}" text-anchor="end"></text>`;return{n:c.n.toUpperCase(),i:cut(insOf(c)[0][0],30),yv:c.yv,tot:c.tot}});
+  s.innerHTML=h+'</g>';const py=qa(s,'.py');return{root:s.querySelector('.root'),R,pn:qa(s,'.pn'),pi:qa(s,'.pi'),pt:qa(s,'.pt'),py}},
+frame(c,t){const AB='ABCDEFGHIJKLMNOPRSTUVZŠČĆŽ',fr=Math.floor(t*18);const hr=(a,b)=>{const x=Math.sin(a*12.9898+b*78.233)*43758.5453;return x-Math.floor(x)};
+  const scr=(str,p,seed)=>{if(p<=0)return'';const n=Math.floor(p*str.length);let o=str.slice(0,n);for(let k=n;k<str.length;k++)o+=str[k]==' '?' ':AB[Math.floor(hr(fr+k,seed)*AB.length)];return o};
+  c.R.forEach((r,i)=>{const s0=.3+i*.2,p=t<s0?0:cl((t-s0)/1);c.pn[i].textContent=p>=1?r.n:scr(r.n,p<=0?0:Math.max(.0001,p),i);const p2=t<s0+.25?0:cl((t-s0-.25)/1.1);c.pi[i].textContent=p2>=1?r.i:(p2>0?scr(r.i,p2,i+50).toLowerCase():'');
+    const q=sg(t,s0+.7,s0+1.4,eo);r.yv.forEach((v,k)=>c.py[i*4+k].textContent=t<s0+.7?'':(v?Math.round(v*q):'–'));c.pt[i].textContent=t<s0+.7?'':Math.round(r.tot*q)});fade(c.root,t,this.dur)}});
+
+/* 9 RAZLAGANJE */
+PC.push({t:'Razlaganje',d:'Jedan broj rastavlja se korak po korak: 597 mobilnosti dijeli se na EU i izvan EU, zatim na države, a na kraju se dijelovi slažu u poredak. Animacija koja objašnjava strukturu podataka.',dur:12,still:11,
+build(s){let h=`<rect width="800" height="1000" fill="${W}"/>`+hdr('Od broja do države',K,'Kako se 597 mobilnosti dijeli')+foot(K,B,O)+'<g class="root">';
+  const eu=cs.filter(c=>c.eu),ne=cs.filter(c=>!c.eu),seq=eu.concat(ne),n=seq.length;const s1=720/T,s2=(720-16)/T,s3=(720-16-2*(n-2))/T;let a1=0,a2=0,a3=0;const P=[];
+  seq.forEach((c,k)=>{const isne=!c.eu,w1=c.tot*s1,w2=c.tot*s2,w3=c.tot*s3;const r=isne?ne.indexOf(c):eu.indexOf(c);
+    P.push({eu:c.eu,j:k,S1:[40+a1,w1],S2:[40+a2+(isne?16:0),w2],S3:[40+a3+(isne?16:0)+k*2-(isne?2:0),w3],S4:[isne?420:40,465+r*18.5,c.tot/53*230]});a1+=w1;a2+=w2;a3+=w3;
+    h+=`<rect class="sg" x="40" y="300" width="0" height="80" fill="${B}"/>`});
+  h+=`<g class="l1" opacity="0"><text x="40" y="282" ${DF} font-weight="800" font-size="26" fill="${K}">${T} mobilnosti</text></g><g class="l2" opacity="0"><text x="40" y="282" ${DF} font-weight="800" font-size="22" fill="${B}">EU · ${TE}</text><text x="${f1(40+TE*s2+16)}" y="282" ${DF} font-weight="800" font-size="22" fill="${O}">izvan EU · ${T-TE}</text></g>`;
+  h+='<g class="l3" opacity="0">'+P.filter(p=>p.S3[1]>28).map(p=>`<text transform="translate(${f1(p.S3[0]+4)} 398) rotate(45)" ${TF} font-size="13" font-weight="600" fill="${K}">${seq[p.j].n}</text>`).join('')+'</g>';
+  h+=`<g class="l4" opacity="0"><text x="40" y="450" ${DF} font-weight="800" font-size="18" fill="${B}">EU · ${TE}</text><text x="420" y="450" ${DF} font-weight="800" font-size="18" fill="${O}">izvan EU · ${T-TE}</text>${P.map(p=>`<text x="${f1(p.S4[0]+p.S4[2]+6)}" y="${f1(p.S4[1]+10.5)}" ${TF} font-size="13" fill="${K}">${seq[p.j].n} <tspan font-weight="700">${seq[p.j].tot}</tspan></text>`).join('')}</g>`;
+  s.innerHTML=h+'</g>';return{root:s.querySelector('.root'),r:qa(s,'.sg'),P,l:[1,2,3,4].map(i=>s.querySelector('.l'+i))}},
+frame(c,t){const g=sg(t,.3,1.3),p12=sg(t,2.2,3.2),p23=sg(t,4.2,5.2);c.P.forEach((p,i)=>{let x,w,y=300,hh=80;const xA=lp(p.S1[0],p.S2[0],p12),wA=lp(p.S1[1],p.S2[1],p12);x=lp(xA,p.S3[0],p23);w=lp(wA,p.S3[1],p23);
+    if(t<2.2){x=40+(p.S1[0]-40)*g;w=p.S1[1]*g}const p34=sg(t,6.4+p.j*.025,7.6+p.j*.025);if(p34>0){x=lp(x,p.S4[0],p34);w=lp(w,p.S4[2],p34);y=lp(300,p.S4[1],p34);hh=lp(80,11,p34)}
+    const e=c.r[i];e.setAttribute('x',f1(x));e.setAttribute('y',f1(y));e.setAttribute('width',f1(Math.max(0,w)));e.setAttribute('height',f1(hh));e.setAttribute('fill',p.eu?B:mixc(B,O,p12))});
+  c.l[0].setAttribute('opacity',(sg(t,.8,1.2)-sg(t,2,2.3)).toFixed(2));c.l[1].setAttribute('opacity',(sg(t,3,3.4)-sg(t,6.1,6.4)).toFixed(2));c.l[2].setAttribute('opacity',(sg(t,5,5.4)-sg(t,6.1,6.4)).toFixed(2));c.l[3].setAttribute('opacity',sg(t,7.8,8.4).toFixed(2));fade(c.root,t,this.dur)}});
+
+/* 10 KAZALO */
+PC.push({t:'Kazalo institucija',d:'Abecedni popis država i svih partnerskih institucija polako klizi kao odjavna špica. Država koja prolazi sredinom ističe se lijevo, s ukupnim brojem mobilnosti. Jedina animacija koja prikazuje svaku instituciju.',dur:0,still:8,
+build(s){let h=`<defs><clipPath id="kz"><rect x="330" y="176" width="440" height="764"/></clipPath></defs><rect width="800" height="1000" fill="${S}"/>`+hdr('Kazalo institucija',K,`${INS} institucija u ${cs.length} država, abecedno`)+foot(K,B,O);
+  const L=cs.slice().sort((a,b)=>a.n.localeCompare(b.n,'hr'));const it=[];let y=0;L.forEach(c=>{y+=20;it.push({hd:1,c,y});y+=28;insOf(c).forEach(([n,v])=>{it.push({n,v,c,y});y+=24})});const total=y;
+  h+=`<line x1="40" x2="300" y1="560" y2="560" stroke="${K}" stroke-opacity=".3"/><text class="kn" x="40" y="620" ${DF} font-weight="800" font-size="34" fill="${B}"></text><text class="kc" x="36" y="760" ${DF} font-weight="900" font-size="130" fill="${B}"></text><text class="ki" x="40" y="800" ${TF} font-size="17" fill="${K}"></text><text x="40" y="536" ${TF} font-size="15" fill="${K}" opacity=".7">Trenutno u kazalu</text>`;
+  h+=`<g clip-path="url(#kz)"><g class="kg">`+it.map(o=>o.hd?`<g class="ki2"><text x="340" y="${o.y}" ${DF} font-weight="800" font-size="19" fill="${o.c.eu?B:O}">${o.c.n.toUpperCase()}</text><text x="760" y="${o.y}" ${DF} font-weight="800" font-size="19" fill="${o.c.eu?B:O}" text-anchor="end">${o.c.tot}</text></g>`:`<g class="ki2"><text x="340" y="${o.y}" ${TF} font-size="16" fill="${K}">${esc(cut(o.n,40))}</text><text x="760" y="${o.y}" ${TF} font-size="16" fill="${K}" text-anchor="end">${o.v}</text></g>`).join('')+'</g></g>';
+  s.innerHTML=h;this.dur=(total+800)/120;return{g:s.querySelector('.kg'),el:qa(s,'.ki2'),it,kn:s.querySelector('.kn'),kc:s.querySelector('.kc'),ki:s.querySelector('.ki'),total,cur:null}},
+frame(c,t){const off=940-t*120;c.g.setAttribute('transform',`translate(0 ${f1(off)})`);let cur=null;c.it.forEach((o,i)=>{const y=o.y+off;if(o.hd&&y<=566)cur=o.c;if(y>150&&y<980){const dd=Math.abs(y-560)/380;c.el[i].setAttribute('opacity',(1-Math.pow(cl(dd),1.4)*.88).toFixed(2))}});
+  if(cur!==c.cur){c.cur=cur;if(cur){const nm=cur.n.toUpperCase(),w=nm.length*30;c.kn.textContent=nm;if(w>250)c.kn.setAttribute("textLength",250);else c.kn.removeAttribute('textLength');c.kn.setAttribute('fill',cur.eu?B:O);c.kc.textContent=cur.tot;c.kc.setAttribute('fill',cur.eu?B:O);const ni=insOf(cur).length;c.ki.textContent=`mobilnosti · ${ni} ${ni==1?'institucija':ni<5?'institucije':'institucija'}`}else{c.kn.textContent='';c.kc.textContent='';c.ki.textContent=''}}}});
+
+/* engine */
+const D2={0:['Tipografija se slaže','Imena svih država u koje je osoblje putovalo slažu se u jedan tipografski plakat, od najčešćeg odredišta prema rjeđima. Veličina slova odgovara broju mobilnosti, a brojevi uz imena odbrojavaju do konačne vrijednosti. Države izvan EU istaknute su drugom bojom.'],1:['Linije iz Splita','Split je čvorište iz kojeg se crtaju linije za šest regija, kao na karti javnog prijevoza. Stanice su države poredane po udaljenosti od Splita, a veličina stanice pokazuje broj mobilnosti. Narančaste stanice su države izvan EU.'],2:['Brojač godina','Ukupan broj mobilnosti raste kroz četiri natječajne godine, uz traku za svaku godinu. Na kraju se pojavljuju ključne brojke: broj država i institucija, udio mobilnosti izvan EU i rast. Format se jednostavno ažurira svake godine.'],3:['Radar iz Splita','Snop kruži oko Splita i otkriva države u stvarnom smjeru u kojem se nalaze. Duljina zrake odgovara udaljenosti u sažetom mjerilu, a debljina broju mobilnosti.'],7:['Ploča polazaka','Prikaz poput ploče polazaka u luci: slova se izmjenjuju dok se ne slože u ime države i glavne partnerske institucije, a brojevi po godinama odbrojavaju. Tablični podaci predstavljeni na živ i čitljiv način.'],9:['Kazalo institucija','Abecedni popis svih država i partnerskih institucija klizi poput odjavne špice. Država koja prolazi sredinom ističe se s lijeve strane, s ukupnim brojem mobilnosti. Jedini prikaz koji imenuje svaku partnersku instituciju.']};
+const PX=[0,1,2,3,7,9].map(i=>{const p=PC[i];p.t=D2[i][0];p.d=D2[i][1];return p});
+/* engine, adapted for the presentation page: six animations, each loops while it is on screen */
+const TAGS={1:'Razvijeno u prototip Linije iz Splita',4:'Motiv preuzet u prototipu Letovi iz Splita'};
+const grid=document.getElementById('anim-grid');
+grid.innerHTML=PX.map((p,i)=>`<figure class="anim"><svg id="an${i}" viewBox="0 0 800 1000" role="img" aria-label="${p.t}"></svg><figcaption><div class="anim-head"><h3>${i+1} · ${p.t}</h3><button class="replay" type="button" data-r="${i}" aria-label="Ponovi animaciju ${p.t}">Ponovi</button></div>${TAGS[i]?`<span class="tag built">${TAGS[i]}</span>`:''}<p>${p.d}</p></figcaption></figure>`).join('');
+const ST=PX.map((p,i)=>{const svg=document.getElementById('an'+i);let ctx=null;try{ctx=p.build(svg)}catch(e){console.error(p.t,e)}return{p,svg,ctx,start:performance.now(),vis:false}});
+const run=(s,t,n)=>{try{s.p.frame(s.ctx,t,n)}catch(e){console.error(s.p.t,e);s.ctx=null}};
+ST.forEach(s=>s.ctx&&run(s,s.p.still,1)); // finished frame first, so the page is complete at rest
+if(!RM&&'IntersectionObserver' in window){
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{const s=ST[+e.target.id.slice(2)];if(!s)return;if(e.isIntersecting&&!s.vis)s.start=performance.now();s.vis=e.isIntersecting}),{threshold:.25});
+  ST.forEach(s=>obs.observe(s.svg));
+  const loop=now=>{for(const s of ST){if(!s.vis||!s.ctx)continue;const el=(now-s.start)/1000,n=Math.floor(el/s.p.dur),t=el-n*s.p.dur;run(s,t,n)}requestAnimationFrame(loop)};
+  requestAnimationFrame(loop);
+}
+grid.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;const s=ST[+b.dataset.r];s.start=performance.now();if(RM&&s.ctx)run(s,s.p.still,1)});
+}
+
+</script>

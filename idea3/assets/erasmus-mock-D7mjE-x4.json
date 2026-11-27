@@ -1,0 +1,7594 @@
+{
+ "meta": {
+  "version": 1,
+  "generated": "2026-11-26",
+  "source": "mock",
+  "homeId": "HR SPLIT01",
+  "seed": 20261126,
+  "note": "Demo data: real universities and coordinates, invented agreements."
+ },
+ "regions": [
+  {
+   "id": "mediteran",
+   "name": {
+    "hr": "Mediteran",
+    "en": "Mediterranean"
+   },
+   "color": "#0B5FAA",
+   "order": 1
+  },
+  {
+   "id": "srednja",
+   "name": {
+    "hr": "Srednja Europa",
+    "en": "Central Europe"
+   },
+   "color": "#4F86BF",
+   "order": 2
+  },
+  {
+   "id": "zapadna",
+   "name": {
+    "hr": "Zapadna Europa",
+    "en": "Western Europe"
+   },
+   "color": "#A9CBE6",
+   "order": 3
+  },
+  {
+   "id": "sjever",
+   "name": {
+    "hr": "Sjever i Baltik",
+    "en": "North & Baltic"
+   },
+   "color": "#3FB27F",
+   "order": 4
+  },
+  {
+   "id": "jugoistok",
+   "name": {
+    "hr": "Jugoistok i istok",
+    "en": "South-East & East"
+   },
+   "color": "#C8B99A",
+   "order": 5
+  },
+  {
+   "id": "svijet",
+   "name": {
+    "hr": "Ostatak svijeta",
+    "en": "Rest of the world"
+   },
+   "color": "#F06FA8",
+   "order": 6
+  }
+ ],
+ "countries": [
+  {
+   "code": "IT",
+   "name": {
+    "hr": "Italija",
+    "en": "Italy"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "MT",
+   "name": {
+    "hr": "Malta",
+    "en": "Malta"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "GR",
+   "name": {
+    "hr": "Grčka",
+    "en": "Greece"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "ES",
+   "name": {
+    "hr": "Španjolska",
+    "en": "Spain"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "CY",
+   "name": {
+    "hr": "Cipar",
+    "en": "Cyprus"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "PT",
+   "name": {
+    "hr": "Portugal",
+    "en": "Portugal"
+   },
+   "region": "mediteran",
+   "eu": true
+  },
+  {
+   "code": "SI",
+   "name": {
+    "hr": "Slovenija",
+    "en": "Slovenia"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "HU",
+   "name": {
+    "hr": "Mađarska",
+    "en": "Hungary"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "SK",
+   "name": {
+    "hr": "Slovačka",
+    "en": "Slovakia"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "AT",
+   "name": {
+    "hr": "Austrija",
+    "en": "Austria"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "CZ",
+   "name": {
+    "hr": "Češka",
+    "en": "Czechia"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "CH",
+   "name": {
+    "hr": "Švicarska",
+    "en": "Switzerland"
+   },
+   "region": "srednja",
+   "eu": false
+  },
+  {
+   "code": "PL",
+   "name": {
+    "hr": "Poljska",
+    "en": "Poland"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "DE",
+   "name": {
+    "hr": "Njemačka",
+    "en": "Germany"
+   },
+   "region": "srednja",
+   "eu": true
+  },
+  {
+   "code": "BE",
+   "name": {
+    "hr": "Belgija",
+    "en": "Belgium"
+   },
+   "region": "zapadna",
+   "eu": true
+  },
+  {
+   "code": "FR",
+   "name": {
+    "hr": "Francuska",
+    "en": "France"
+   },
+   "region": "zapadna",
+   "eu": true
+  },
+  {
+   "code": "NL",
+   "name": {
+    "hr": "Nizozemska",
+    "en": "Netherlands"
+   },
+   "region": "zapadna",
+   "eu": true
+  },
+  {
+   "code": "GB",
+   "name": {
+    "hr": "Ujedinjeno Kraljevstvo",
+    "en": "United Kingdom"
+   },
+   "region": "zapadna",
+   "eu": false
+  },
+  {
+   "code": "IE",
+   "name": {
+    "hr": "Irska",
+    "en": "Ireland"
+   },
+   "region": "zapadna",
+   "eu": true
+  },
+  {
+   "code": "DK",
+   "name": {
+    "hr": "Danska",
+    "en": "Denmark"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "LT",
+   "name": {
+    "hr": "Litva",
+    "en": "Lithuania"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "LV",
+   "name": {
+    "hr": "Latvija",
+    "en": "Latvia"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "SE",
+   "name": {
+    "hr": "Švedska",
+    "en": "Sweden"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "EE",
+   "name": {
+    "hr": "Estonija",
+    "en": "Estonia"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "NO",
+   "name": {
+    "hr": "Norveška",
+    "en": "Norway"
+   },
+   "region": "sjever",
+   "eu": false
+  },
+  {
+   "code": "FI",
+   "name": {
+    "hr": "Finska",
+    "en": "Finland"
+   },
+   "region": "sjever",
+   "eu": true
+  },
+  {
+   "code": "IS",
+   "name": {
+    "hr": "Island",
+    "en": "Iceland"
+   },
+   "region": "sjever",
+   "eu": false
+  },
+  {
+   "code": "BA",
+   "name": {
+    "hr": "Bosna i Hercegovina",
+    "en": "Bosnia and Herzegovina"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "ME",
+   "name": {
+    "hr": "Crna Gora",
+    "en": "Montenegro"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "RS",
+   "name": {
+    "hr": "Srbija",
+    "en": "Serbia"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "AL",
+   "name": {
+    "hr": "Albanija",
+    "en": "Albania"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "MK",
+   "name": {
+    "hr": "Sjeverna Makedonija",
+    "en": "North Macedonia"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "BG",
+   "name": {
+    "hr": "Bugarska",
+    "en": "Bulgaria"
+   },
+   "region": "jugoistok",
+   "eu": true
+  },
+  {
+   "code": "RO",
+   "name": {
+    "hr": "Rumunjska",
+    "en": "Romania"
+   },
+   "region": "jugoistok",
+   "eu": true
+  },
+  {
+   "code": "UA",
+   "name": {
+    "hr": "Ukrajina",
+    "en": "Ukraine"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "TR",
+   "name": {
+    "hr": "Turska",
+    "en": "Türkiye"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "GE",
+   "name": {
+    "hr": "Gruzija",
+    "en": "Georgia"
+   },
+   "region": "jugoistok",
+   "eu": false
+  },
+  {
+   "code": "US",
+   "name": {
+    "hr": "SAD",
+    "en": "United States"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "CA",
+   "name": {
+    "hr": "Kanada",
+    "en": "Canada"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "JP",
+   "name": {
+    "hr": "Japan",
+    "en": "Japan"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "KR",
+   "name": {
+    "hr": "Južna Koreja",
+    "en": "South Korea"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "AU",
+   "name": {
+    "hr": "Australija",
+    "en": "Australia"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "MA",
+   "name": {
+    "hr": "Maroko",
+    "en": "Morocco"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "JO",
+   "name": {
+    "hr": "Jordan",
+    "en": "Jordan"
+   },
+   "region": "svijet",
+   "eu": false
+  },
+  {
+   "code": "HR",
+   "name": {
+    "hr": "Hrvatska",
+    "en": "Croatia"
+   },
+   "region": "srednja",
+   "eu": true
+  }
+ ],
+ "institutions": [
+  {
+   "id": "HR SPLIT01",
+   "parentId": null,
+   "name": {
+    "hr": "Sveučilište u Splitu",
+    "en": "University of Split"
+   },
+   "short": "UNIST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5089,
+   "lon": 16.4689,
+   "url": "https://www.unist.hr"
+  },
+  {
+   "id": "HR SPLIT01-fesb",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Fakultet elektrotehnike, strojarstva i brodogradnje",
+    "en": "Faculty of Electrical Engineering, Mechanical Engineering and Naval Architecture"
+   },
+   "short": "FESB",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5113,
+   "lon": 16.4686
+  },
+  {
+   "id": "HR SPLIT01-efst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Ekonomski fakultet",
+    "en": "Faculty of Economics, Business and Tourism"
+   },
+   "short": "EFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5106,
+   "lon": 16.4676
+  },
+  {
+   "id": "HR SPLIT01-ffst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Filozofski fakultet",
+    "en": "Faculty of Humanities and Social Sciences"
+   },
+   "short": "FFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5085,
+   "lon": 16.4652
+  },
+  {
+   "id": "HR SPLIT01-pmfst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Prirodoslovno-matematički fakultet",
+    "en": "Faculty of Science"
+   },
+   "short": "PMFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5081,
+   "lon": 16.4688
+  },
+  {
+   "id": "HR SPLIT01-mefst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Medicinski fakultet",
+    "en": "School of Medicine"
+   },
+   "short": "MEFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5042,
+   "lon": 16.4584
+  },
+  {
+   "id": "HR SPLIT01-fgag",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Fakultet građevinarstva, arhitekture i geodezije",
+    "en": "Faculty of Civil Engineering, Architecture and Geodesy"
+   },
+   "short": "FGAG",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5103,
+   "lon": 16.4693
+  },
+  {
+   "id": "HR SPLIT01-umas",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Umjetnička akademija",
+    "en": "Arts Academy"
+   },
+   "short": "UMAS",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5079,
+   "lon": 16.4402
+  },
+  {
+   "id": "HR SPLIT01-ktf",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Kemijsko-tehnološki fakultet",
+    "en": "Faculty of Chemistry and Technology"
+   },
+   "short": "KTF",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.511,
+   "lon": 16.4698
+  },
+  {
+   "id": "HR SPLIT01-pravst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Pravni fakultet",
+    "en": "Faculty of Law"
+   },
+   "short": "PFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5089,
+   "lon": 16.4676
+  },
+  {
+   "id": "HR SPLIT01-pfst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Pomorski fakultet",
+    "en": "Faculty of Maritime Studies"
+   },
+   "short": "Pomorski",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5061,
+   "lon": 16.4372
+  },
+  {
+   "id": "HR SPLIT01-kifst",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Kineziološki fakultet",
+    "en": "Faculty of Kinesiology"
+   },
+   "short": "KIFST",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5097,
+   "lon": 16.4663
+  },
+  {
+   "id": "HR SPLIT01-kbf",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Katolički bogoslovni fakultet",
+    "en": "Catholic Faculty of Theology"
+   },
+   "short": "KBF",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5141,
+   "lon": 16.4397
+  },
+  {
+   "id": "HR SPLIT01-ozs",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Sveučilišni odjel zdravstvenih studija",
+    "en": "University Department of Health Studies"
+   },
+   "short": "OZS",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5048,
+   "lon": 16.4591
+  },
+  {
+   "id": "HR SPLIT01-ofz",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Sveučilišni odjel za forenzične znanosti",
+    "en": "University Department of Forensic Sciences"
+   },
+   "short": "OFZ",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5084,
+   "lon": 16.4693
+  },
+  {
+   "id": "HR SPLIT01-oss",
+   "parentId": "HR SPLIT01",
+   "name": {
+    "hr": "Sveučilišni odjel za stručne studije",
+    "en": "University Department of Professional Studies"
+   },
+   "short": "OSS",
+   "city": {
+    "hr": "Split",
+    "en": "Split"
+   },
+   "country": "HR",
+   "lat": 43.5112,
+   "lon": 16.471
+  },
+  {
+   "id": "I MILANO02",
+   "parentId": null,
+   "name": {
+    "en": "Politecnico di Milano"
+   },
+   "short": "PM",
+   "city": {
+    "hr": "Milano",
+    "en": "Milan"
+   },
+   "country": "IT",
+   "lat": 45.4781,
+   "lon": 9.2273,
+   "url": "https://www.polimi.it"
+  },
+  {
+   "id": "I MILANO01",
+   "parentId": null,
+   "name": {
+    "en": "University of Milan",
+    "local": "Università degli Studi di Milano"
+   },
+   "short": "M",
+   "city": {
+    "hr": "Milano",
+    "en": "Milan"
+   },
+   "country": "IT",
+   "lat": 45.4602,
+   "lon": 9.1946,
+   "url": "https://www.unimi.it"
+  },
+  {
+   "id": "I MILANO16",
+   "parentId": null,
+   "name": {
+    "en": "University of Milano-Bicocca",
+    "local": "Università degli Studi di Milano-Bicocca"
+   },
+   "short": "M",
+   "city": {
+    "hr": "Milano",
+    "en": "Milan"
+   },
+   "country": "IT",
+   "lat": 45.5138,
+   "lon": 9.211,
+   "url": "https://www.unimib.it"
+  },
+  {
+   "id": "I ROMA01",
+   "parentId": null,
+   "name": {
+    "en": "Sapienza University of Rome",
+    "local": "Sapienza Università di Roma"
+   },
+   "short": "SR",
+   "city": {
+    "hr": "Rim",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "lat": 41.9029,
+   "lon": 12.5145,
+   "url": "https://www.uniroma1.it"
+  },
+  {
+   "id": "I ROMA06",
+   "parentId": null,
+   "name": {
+    "en": "University of Rome Tor Vergata",
+    "local": "Università degli Studi di Roma Tor Vergata"
+   },
+   "short": "RTV",
+   "city": {
+    "hr": "Rim",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "lat": 41.8536,
+   "lon": 12.6046,
+   "url": "https://www.uniroma2.it"
+  },
+  {
+   "id": "I ROMA16",
+   "parentId": null,
+   "name": {
+    "en": "Roma Tre University",
+    "local": "Università degli Studi Roma Tre"
+   },
+   "short": "RT",
+   "city": {
+    "hr": "Rim",
+    "en": "Rome"
+   },
+   "country": "IT",
+   "lat": 41.8634,
+   "lon": 12.479,
+   "url": "https://www.uniroma3.it"
+  },
+  {
+   "id": "I BOLOGNA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Bologna",
+    "local": "Alma Mater Studiorum – Università di Bologna"
+   },
+   "short": "B",
+   "city": {
+    "en": "Bologna"
+   },
+   "country": "IT",
+   "lat": 44.4963,
+   "lon": 11.3527,
+   "url": "https://www.unibo.it"
+  },
+  {
+   "id": "I PADOVA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Padua",
+    "local": "Università degli Studi di Padova"
+   },
+   "short": "P",
+   "city": {
+    "hr": "Padova",
+    "en": "Padua"
+   },
+   "country": "IT",
+   "lat": 45.4064,
+   "lon": 11.8768,
+   "url": "https://www.unipd.it"
+  },
+  {
+   "id": "I TRIESTE01",
+   "parentId": null,
+   "name": {
+    "en": "University of Trieste",
+    "local": "Università degli Studi di Trieste"
+   },
+   "short": "T",
+   "city": {
+    "hr": "Trst",
+    "en": "Trieste"
+   },
+   "country": "IT",
+   "lat": 45.6582,
+   "lon": 13.7944,
+   "url": "https://www.units.it"
+  },
+  {
+   "id": "I BARI01",
+   "parentId": null,
+   "name": {
+    "en": "University of Bari Aldo Moro",
+    "local": "Università degli Studi di Bari Aldo Moro"
+   },
+   "short": "BAM",
+   "city": {
+    "en": "Bari"
+   },
+   "country": "IT",
+   "lat": 41.1209,
+   "lon": 16.8696,
+   "url": "https://www.uniba.it"
+  },
+  {
+   "id": "I ANCONA01",
+   "parentId": null,
+   "name": {
+    "en": "Marche Polytechnic University",
+    "local": "Università Politecnica delle Marche"
+   },
+   "short": "MP",
+   "city": {
+    "hr": "Ankona",
+    "en": "Ancona"
+   },
+   "country": "IT",
+   "lat": 43.5869,
+   "lon": 13.516,
+   "url": "https://www.univpm.it"
+  },
+  {
+   "id": "I NAPOLI01",
+   "parentId": null,
+   "name": {
+    "en": "University of Naples Federico II",
+    "local": "Università degli Studi di Napoli Federico II"
+   },
+   "short": "NFI",
+   "city": {
+    "hr": "Napulj",
+    "en": "Naples"
+   },
+   "country": "IT",
+   "lat": 40.8448,
+   "lon": 14.2576,
+   "url": "https://www.unina.it"
+  },
+  {
+   "id": "I TORINO02",
+   "parentId": null,
+   "name": {
+    "en": "Polytechnic University of Turin",
+    "local": "Politecnico di Torino"
+   },
+   "short": "PT",
+   "city": {
+    "hr": "Torino",
+    "en": "Turin"
+   },
+   "country": "IT",
+   "lat": 45.0625,
+   "lon": 7.6622,
+   "url": "https://www.polito.it"
+  },
+  {
+   "id": "I FIRENZE01",
+   "parentId": null,
+   "name": {
+    "en": "University of Florence",
+    "local": "Università degli Studi di Firenze"
+   },
+   "short": "F",
+   "city": {
+    "hr": "Firenca",
+    "en": "Florence"
+   },
+   "country": "IT",
+   "lat": 43.7778,
+   "lon": 11.2597,
+   "url": "https://www.unifi.it"
+  },
+  {
+   "id": "MT MALTA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Malta",
+    "local": "L-Università ta' Malta"
+   },
+   "short": "M",
+   "city": {
+    "en": "Msida"
+   },
+   "country": "MT",
+   "lat": 35.9024,
+   "lon": 14.4836,
+   "url": "https://www.um.edu.mt"
+  },
+  {
+   "id": "CY NICOSIA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Cyprus",
+    "local": "Πανεπιστήμιο Κύπρου"
+   },
+   "short": "C",
+   "city": {
+    "hr": "Nikozija",
+    "en": "Nicosia"
+   },
+   "country": "CY",
+   "lat": 35.1453,
+   "lon": 33.411,
+   "url": "https://www.ucy.ac.cy"
+  },
+  {
+   "id": "G ATHINE01",
+   "parentId": null,
+   "name": {
+    "en": "National and Kapodistrian University of Athens",
+    "local": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών"
+   },
+   "short": "NKA",
+   "city": {
+    "hr": "Atena",
+    "en": "Athens"
+   },
+   "country": "GR",
+   "lat": 37.968,
+   "lon": 23.779,
+   "url": "https://www.uoa.gr"
+  },
+  {
+   "id": "G ATHINE02",
+   "parentId": null,
+   "name": {
+    "en": "National Technical University of Athens",
+    "local": "Εθνικό Μετσόβιο Πολυτεχνείο"
+   },
+   "short": "NTA",
+   "city": {
+    "hr": "Atena",
+    "en": "Athens"
+   },
+   "country": "GR",
+   "lat": 37.9785,
+   "lon": 23.783,
+   "url": "https://www.ntua.gr"
+  },
+  {
+   "id": "G THESSAL01",
+   "parentId": null,
+   "name": {
+    "en": "Aristotle University of Thessaloniki",
+    "local": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης"
+   },
+   "short": "AT",
+   "city": {
+    "hr": "Solun",
+    "en": "Thessaloniki"
+   },
+   "country": "GR",
+   "lat": 40.6301,
+   "lon": 22.9563,
+   "url": "https://www.auth.gr"
+  },
+  {
+   "id": "G KRITIS09",
+   "parentId": null,
+   "name": {
+    "en": "Technical University of Crete",
+    "local": "Πολυτεχνείο Κρήτης"
+   },
+   "short": "TC",
+   "city": {
+    "hr": "Hanija",
+    "en": "Chania"
+   },
+   "country": "GR",
+   "lat": 35.532,
+   "lon": 24.067,
+   "url": "https://www.tuc.gr"
+  },
+  {
+   "id": "E MADRID03",
+   "parentId": null,
+   "name": {
+    "en": "Complutense University of Madrid",
+    "local": "Universidad Complutense de Madrid"
+   },
+   "short": "CM",
+   "city": {
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "lat": 40.4479,
+   "lon": -3.7287,
+   "url": "https://www.ucm.es"
+  },
+  {
+   "id": "E MADRID05",
+   "parentId": null,
+   "name": {
+    "en": "Technical University of Madrid",
+    "local": "Universidad Politécnica de Madrid"
+   },
+   "short": "TM",
+   "city": {
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "lat": 40.4494,
+   "lon": -3.7193,
+   "url": "https://www.upm.es"
+  },
+  {
+   "id": "E MADRID14",
+   "parentId": null,
+   "name": {
+    "en": "Charles III University of Madrid",
+    "local": "Universidad Carlos III de Madrid"
+   },
+   "short": "CIM",
+   "city": {
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "lat": 40.3326,
+   "lon": -3.765,
+   "url": "https://www.uc3m.es"
+  },
+  {
+   "id": "E MADRID04",
+   "parentId": null,
+   "name": {
+    "en": "Autonomous University of Madrid",
+    "local": "Universidad Autónoma de Madrid"
+   },
+   "short": "AM",
+   "city": {
+    "en": "Madrid"
+   },
+   "country": "ES",
+   "lat": 40.5446,
+   "lon": -3.6966,
+   "url": "https://www.uam.es"
+  },
+  {
+   "id": "E BARCELO01",
+   "parentId": null,
+   "name": {
+    "en": "University of Barcelona",
+    "local": "Universitat de Barcelona"
+   },
+   "short": "B",
+   "city": {
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "lat": 41.3866,
+   "lon": 2.164,
+   "url": "https://www.ub.edu"
+  },
+  {
+   "id": "E BARCELO03",
+   "parentId": null,
+   "name": {
+    "en": "Polytechnic University of Catalonia",
+    "local": "Universitat Politècnica de Catalunya"
+   },
+   "short": "PC",
+   "city": {
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "lat": 41.3891,
+   "lon": 2.1133,
+   "url": "https://www.upc.edu"
+  },
+  {
+   "id": "E BARCELO15",
+   "parentId": null,
+   "name": {
+    "en": "Pompeu Fabra University",
+    "local": "Universitat Pompeu Fabra"
+   },
+   "short": "PF",
+   "city": {
+    "en": "Barcelona"
+   },
+   "country": "ES",
+   "lat": 41.379,
+   "lon": 2.18,
+   "url": "https://www.upf.edu"
+  },
+  {
+   "id": "E VALENCI01",
+   "parentId": null,
+   "name": {
+    "en": "University of Valencia",
+    "local": "Universitat de València"
+   },
+   "short": "V",
+   "city": {
+    "hr": "Valencija",
+    "en": "Valencia"
+   },
+   "country": "ES",
+   "lat": 39.4799,
+   "lon": -0.3626,
+   "url": "https://www.uv.es"
+  },
+  {
+   "id": "E VALENCI02",
+   "parentId": null,
+   "name": {
+    "en": "Polytechnic University of Valencia",
+    "local": "Universitat Politècnica de València"
+   },
+   "short": "PV",
+   "city": {
+    "hr": "Valencija",
+    "en": "Valencia"
+   },
+   "country": "ES",
+   "lat": 39.4818,
+   "lon": -0.3407,
+   "url": "https://www.upv.es"
+  },
+  {
+   "id": "E GRANADA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Granada",
+    "local": "Universidad de Granada"
+   },
+   "short": "G",
+   "city": {
+    "en": "Granada"
+   },
+   "country": "ES",
+   "lat": 37.1847,
+   "lon": -3.6011,
+   "url": "https://www.ugr.es"
+  },
+  {
+   "id": "E LAS-PAL01",
+   "parentId": null,
+   "name": {
+    "en": "University of Las Palmas de Gran Canaria",
+    "local": "Universidad de Las Palmas de Gran Canaria"
+   },
+   "short": "LPG",
+   "city": {
+    "en": "Las Palmas"
+   },
+   "country": "ES",
+   "lat": 28.0726,
+   "lon": -15.452,
+   "url": "https://www.ulpgc.es"
+  },
+  {
+   "id": "P LISBOA109",
+   "parentId": null,
+   "name": {
+    "en": "University of Lisbon",
+    "local": "Universidade de Lisboa"
+   },
+   "short": "L",
+   "city": {
+    "hr": "Lisabon",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "lat": 38.7527,
+   "lon": -9.1586,
+   "url": "https://www.ulisboa.pt"
+  },
+  {
+   "id": "P LISBOA03",
+   "parentId": null,
+   "name": {
+    "en": "NOVA University Lisbon",
+    "local": "Universidade NOVA de Lisboa"
+   },
+   "short": "NL",
+   "city": {
+    "hr": "Lisabon",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "lat": 38.733,
+   "lon": -9.159,
+   "url": "https://www.unl.pt"
+  },
+  {
+   "id": "P LISBOA07",
+   "parentId": null,
+   "name": {
+    "en": "ISCTE – University Institute of Lisbon",
+    "local": "ISCTE – Instituto Universitário de Lisboa"
+   },
+   "short": "IIL",
+   "city": {
+    "hr": "Lisabon",
+    "en": "Lisbon"
+   },
+   "country": "PT",
+   "lat": 38.7487,
+   "lon": -9.1534,
+   "url": "https://www.iscte-iul.pt"
+  },
+  {
+   "id": "P PORTO02",
+   "parentId": null,
+   "name": {
+    "en": "University of Porto",
+    "local": "Universidade do Porto"
+   },
+   "short": "P",
+   "city": {
+    "en": "Porto"
+   },
+   "country": "PT",
+   "lat": 41.147,
+   "lon": -8.6155,
+   "url": "https://www.up.pt"
+  },
+  {
+   "id": "P COIMBRA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Coimbra",
+    "local": "Universidade de Coimbra"
+   },
+   "short": "C",
+   "city": {
+    "en": "Coimbra"
+   },
+   "country": "PT",
+   "lat": 40.2073,
+   "lon": -8.4256,
+   "url": "https://www.uc.pt"
+  },
+  {
+   "id": "SI LJUBLJA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Ljubljana",
+    "local": "Univerza v Ljubljani"
+   },
+   "short": "L",
+   "city": {
+    "en": "Ljubljana"
+   },
+   "country": "SI",
+   "lat": 46.049,
+   "lon": 14.504,
+   "url": "https://www.uni-lj.si"
+  },
+  {
+   "id": "SI MARIBOR01",
+   "parentId": null,
+   "name": {
+    "en": "University of Maribor",
+    "local": "Univerza v Mariboru"
+   },
+   "short": "M",
+   "city": {
+    "en": "Maribor"
+   },
+   "country": "SI",
+   "lat": 46.559,
+   "lon": 15.638,
+   "url": "https://www.um.si"
+  },
+  {
+   "id": "SI KOPER03",
+   "parentId": null,
+   "name": {
+    "en": "University of Primorska",
+    "local": "Univerza na Primorskem"
+   },
+   "short": "P",
+   "city": {
+    "en": "Koper"
+   },
+   "country": "SI",
+   "lat": 45.545,
+   "lon": 13.73,
+   "url": "https://www.upr.si"
+  },
+  {
+   "id": "HU BUDAPES01",
+   "parentId": null,
+   "name": {
+    "en": "Eötvös Loránd University",
+    "local": "Eötvös Loránd Tudományegyetem"
+   },
+   "short": "EL",
+   "city": {
+    "hr": "Budimpešta",
+    "en": "Budapest"
+   },
+   "country": "HU",
+   "lat": 47.49,
+   "lon": 19.06,
+   "url": "https://www.elte.hu"
+  },
+  {
+   "id": "HU BUDAPES02",
+   "parentId": null,
+   "name": {
+    "en": "Budapest University of Technology and Economics",
+    "local": "Budapesti Műszaki és Gazdaságtudományi Egyetem"
+   },
+   "short": "BTE",
+   "city": {
+    "hr": "Budimpešta",
+    "en": "Budapest"
+   },
+   "country": "HU",
+   "lat": 47.481,
+   "lon": 19.056,
+   "url": "https://www.bme.hu"
+  },
+  {
+   "id": "HU PECS01",
+   "parentId": null,
+   "name": {
+    "en": "University of Pécs",
+    "local": "Pécsi Tudományegyetem"
+   },
+   "short": "P",
+   "city": {
+    "hr": "Pečuh",
+    "en": "Pécs"
+   },
+   "country": "HU",
+   "lat": 46.076,
+   "lon": 18.228,
+   "url": "https://www.pte.hu"
+  },
+  {
+   "id": "SK BRATISL02",
+   "parentId": null,
+   "name": {
+    "en": "Comenius University Bratislava",
+    "local": "Univerzita Komenského v Bratislave"
+   },
+   "short": "CB",
+   "city": {
+    "en": "Bratislava"
+   },
+   "country": "SK",
+   "lat": 48.144,
+   "lon": 17.114,
+   "url": "https://www.uniba.sk"
+  },
+  {
+   "id": "SK KOSICE03",
+   "parentId": null,
+   "name": {
+    "en": "Technical University of Košice",
+    "local": "Technická univerzita v Košiciach"
+   },
+   "short": "TK",
+   "city": {
+    "en": "Košice"
+   },
+   "country": "SK",
+   "lat": 48.731,
+   "lon": 21.245,
+   "url": "https://www.tuke.sk"
+  },
+  {
+   "id": "A WIEN01",
+   "parentId": null,
+   "name": {
+    "en": "University of Vienna",
+    "local": "Universität Wien"
+   },
+   "short": "V",
+   "city": {
+    "hr": "Beč",
+    "en": "Vienna"
+   },
+   "country": "AT",
+   "lat": 48.2132,
+   "lon": 16.36,
+   "url": "https://www.univie.ac.at"
+  },
+  {
+   "id": "A WIEN02",
+   "parentId": null,
+   "name": {
+    "en": "TU Wien",
+    "local": "Technische Universität Wien"
+   },
+   "short": "TW",
+   "city": {
+    "hr": "Beč",
+    "en": "Vienna"
+   },
+   "country": "AT",
+   "lat": 48.199,
+   "lon": 16.37,
+   "url": "https://www.tuwien.at"
+  },
+  {
+   "id": "A WIEN05",
+   "parentId": null,
+   "name": {
+    "en": "Vienna University of Economics and Business",
+    "local": "Wirtschaftsuniversität Wien"
+   },
+   "short": "VEB",
+   "city": {
+    "hr": "Beč",
+    "en": "Vienna"
+   },
+   "country": "AT",
+   "lat": 48.213,
+   "lon": 16.408,
+   "url": "https://www.wu.ac.at"
+  },
+  {
+   "id": "A GRAZ01",
+   "parentId": null,
+   "name": {
+    "en": "University of Graz",
+    "local": "Karl-Franzens-Universität Graz"
+   },
+   "short": "G",
+   "city": {
+    "en": "Graz"
+   },
+   "country": "AT",
+   "lat": 47.0778,
+   "lon": 15.4497,
+   "url": "https://www.uni-graz.at"
+  },
+  {
+   "id": "A GRAZ02",
+   "parentId": null,
+   "name": {
+    "en": "Graz University of Technology",
+    "local": "Technische Universität Graz"
+   },
+   "short": "GT",
+   "city": {
+    "en": "Graz"
+   },
+   "country": "AT",
+   "lat": 47.069,
+   "lon": 15.45,
+   "url": "https://www.tugraz.at"
+  },
+  {
+   "id": "CZ PRAHA07",
+   "parentId": null,
+   "name": {
+    "en": "Charles University",
+    "local": "Univerzita Karlova"
+   },
+   "short": "C",
+   "city": {
+    "hr": "Prag",
+    "en": "Prague"
+   },
+   "country": "CZ",
+   "lat": 50.088,
+   "lon": 14.404,
+   "url": "https://www.cuni.cz"
+  },
+  {
+   "id": "CZ PRAHA10",
+   "parentId": null,
+   "name": {
+    "en": "Czech Technical University in Prague",
+    "local": "České vysoké učení technické v Praze"
+   },
+   "short": "CTP",
+   "city": {
+    "hr": "Prag",
+    "en": "Prague"
+   },
+   "country": "CZ",
+   "lat": 50.103,
+   "lon": 14.391,
+   "url": "https://www.cvut.cz"
+  },
+  {
+   "id": "CZ BRNO05",
+   "parentId": null,
+   "name": {
+    "en": "Masaryk University",
+    "local": "Masarykova univerzita"
+   },
+   "short": "M",
+   "city": {
+    "en": "Brno"
+   },
+   "country": "CZ",
+   "lat": 49.199,
+   "lon": 16.606,
+   "url": "https://www.muni.cz"
+  },
+  {
+   "id": "CH ZURICH01",
+   "parentId": null,
+   "name": {
+    "en": "University of Zurich",
+    "local": "Universität Zürich"
+   },
+   "short": "Z",
+   "city": {
+    "hr": "Zürich",
+    "en": "Zurich"
+   },
+   "country": "CH",
+   "lat": 47.3744,
+   "lon": 8.551,
+   "url": "https://www.uzh.ch"
+  },
+  {
+   "id": "PL KRAKOW01",
+   "parentId": null,
+   "name": {
+    "en": "Jagiellonian University",
+    "local": "Uniwersytet Jagielloński"
+   },
+   "short": "J",
+   "city": {
+    "hr": "Krakov",
+    "en": "Kraków"
+   },
+   "country": "PL",
+   "lat": 50.061,
+   "lon": 19.933,
+   "url": "https://www.uj.edu.pl"
+  },
+  {
+   "id": "PL KRAKOW02",
+   "parentId": null,
+   "name": {
+    "en": "AGH University of Krakow",
+    "local": "Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie"
+   },
+   "short": "AK",
+   "city": {
+    "hr": "Krakov",
+    "en": "Kraków"
+   },
+   "country": "PL",
+   "lat": 50.065,
+   "lon": 19.923,
+   "url": "https://www.agh.edu.pl"
+  },
+  {
+   "id": "PL KRAKOW04",
+   "parentId": null,
+   "name": {
+    "en": "Krakow University of Economics",
+    "local": "Uniwersytet Ekonomiczny w Krakowie"
+   },
+   "short": "KE",
+   "city": {
+    "hr": "Krakov",
+    "en": "Kraków"
+   },
+   "country": "PL",
+   "lat": 50.069,
+   "lon": 19.955,
+   "url": "https://www.uek.krakow.pl"
+  },
+  {
+   "id": "PL WARSZAW01",
+   "parentId": null,
+   "name": {
+    "en": "University of Warsaw",
+    "local": "Uniwersytet Warszawski"
+   },
+   "short": "W",
+   "city": {
+    "hr": "Varšava",
+    "en": "Warsaw"
+   },
+   "country": "PL",
+   "lat": 52.24,
+   "lon": 21.019,
+   "url": "https://www.uw.edu.pl"
+  },
+  {
+   "id": "PL WARSZAW02",
+   "parentId": null,
+   "name": {
+    "en": "Warsaw University of Technology",
+    "local": "Politechnika Warszawska"
+   },
+   "short": "WT",
+   "city": {
+    "hr": "Varšava",
+    "en": "Warsaw"
+   },
+   "country": "PL",
+   "lat": 52.221,
+   "lon": 21.01,
+   "url": "https://www.pw.edu.pl"
+  },
+  {
+   "id": "PL WROCLAW01",
+   "parentId": null,
+   "name": {
+    "en": "University of Wrocław",
+    "local": "Uniwersytet Wrocławski"
+   },
+   "short": "W",
+   "city": {
+    "en": "Wrocław"
+   },
+   "country": "PL",
+   "lat": 51.114,
+   "lon": 17.034,
+   "url": "https://www.uwr.edu.pl"
+  },
+  {
+   "id": "PL GDANSK01",
+   "parentId": null,
+   "name": {
+    "en": "University of Gdańsk",
+    "local": "Uniwersytet Gdański"
+   },
+   "short": "G",
+   "city": {
+    "hr": "Gdanjsk",
+    "en": "Gdańsk"
+   },
+   "country": "PL",
+   "lat": 54.396,
+   "lon": 18.573,
+   "url": "https://www.ug.edu.pl"
+  },
+  {
+   "id": "PL GDANSK02",
+   "parentId": null,
+   "name": {
+    "en": "Gdańsk University of Technology",
+    "local": "Politechnika Gdańska"
+   },
+   "short": "GT",
+   "city": {
+    "hr": "Gdanjsk",
+    "en": "Gdańsk"
+   },
+   "country": "PL",
+   "lat": 54.371,
+   "lon": 18.619,
+   "url": "https://www.pg.edu.pl"
+  },
+  {
+   "id": "D MUNCHEN02",
+   "parentId": null,
+   "name": {
+    "en": "Technical University of Munich",
+    "local": "Technische Universität München"
+   },
+   "short": "TM",
+   "city": {
+    "hr": "München",
+    "en": "Munich"
+   },
+   "country": "DE",
+   "lat": 48.1497,
+   "lon": 11.5679,
+   "url": "https://www.tum.de"
+  },
+  {
+   "id": "D MUNCHEN01",
+   "parentId": null,
+   "name": {
+    "en": "LMU Munich",
+    "local": "Ludwig-Maximilians-Universität München"
+   },
+   "short": "LM",
+   "city": {
+    "hr": "München",
+    "en": "Munich"
+   },
+   "country": "DE",
+   "lat": 48.1508,
+   "lon": 11.5803,
+   "url": "https://www.lmu.de"
+  },
+  {
+   "id": "D BERLIN01",
+   "parentId": null,
+   "name": {
+    "en": "Freie Universität Berlin"
+   },
+   "short": "FUB",
+   "city": {
+    "en": "Berlin"
+   },
+   "country": "DE",
+   "lat": 52.453,
+   "lon": 13.29,
+   "url": "https://www.fu-berlin.de"
+  },
+  {
+   "id": "D BERLIN13",
+   "parentId": null,
+   "name": {
+    "en": "Humboldt University of Berlin",
+    "local": "Humboldt-Universität zu Berlin"
+   },
+   "short": "HB",
+   "city": {
+    "en": "Berlin"
+   },
+   "country": "DE",
+   "lat": 52.518,
+   "lon": 13.393,
+   "url": "https://www.hu-berlin.de"
+  },
+  {
+   "id": "D BONN01",
+   "parentId": null,
+   "name": {
+    "en": "University of Bonn",
+    "local": "Rheinische Friedrich-Wilhelms-Universität Bonn"
+   },
+   "short": "B",
+   "city": {
+    "en": "Bonn"
+   },
+   "country": "DE",
+   "lat": 50.7339,
+   "lon": 7.1022,
+   "url": "https://www.uni-bonn.de"
+  },
+  {
+   "id": "D HEIDELB01",
+   "parentId": null,
+   "name": {
+    "en": "Heidelberg University",
+    "local": "Ruprecht-Karls-Universität Heidelberg"
+   },
+   "short": "H",
+   "city": {
+    "en": "Heidelberg"
+   },
+   "country": "DE",
+   "lat": 49.41,
+   "lon": 8.706,
+   "url": "https://www.uni-heidelberg.de"
+  },
+  {
+   "id": "D HAMBURG01",
+   "parentId": null,
+   "name": {
+    "en": "University of Hamburg",
+    "local": "Universität Hamburg"
+   },
+   "short": "H",
+   "city": {
+    "en": "Hamburg"
+   },
+   "country": "DE",
+   "lat": 53.567,
+   "lon": 9.984,
+   "url": "https://www.uni-hamburg.de"
+  },
+  {
+   "id": "B LEUVEN01",
+   "parentId": null,
+   "name": {
+    "en": "KU Leuven"
+   },
+   "short": "KL",
+   "city": {
+    "en": "Leuven"
+   },
+   "country": "BE",
+   "lat": 50.877,
+   "lon": 4.7,
+   "url": "https://www.kuleuven.be"
+  },
+  {
+   "id": "B GENT01",
+   "parentId": null,
+   "name": {
+    "en": "Ghent University",
+    "local": "Universiteit Gent"
+   },
+   "short": "G",
+   "city": {
+    "hr": "Gent",
+    "en": "Ghent"
+   },
+   "country": "BE",
+   "lat": 51.047,
+   "lon": 3.728,
+   "url": "https://www.ugent.be"
+  },
+  {
+   "id": "B BRUXEL04",
+   "parentId": null,
+   "name": {
+    "en": "Université libre de Bruxelles"
+   },
+   "short": "UB",
+   "city": {
+    "hr": "Bruxelles",
+    "en": "Brussels"
+   },
+   "country": "BE",
+   "lat": 50.813,
+   "lon": 4.382,
+   "url": "https://www.ulb.be"
+  },
+  {
+   "id": "B BRUSSEL01",
+   "parentId": null,
+   "name": {
+    "en": "Vrije Universiteit Brussel"
+   },
+   "short": "VUB",
+   "city": {
+    "hr": "Bruxelles",
+    "en": "Brussels"
+   },
+   "country": "BE",
+   "lat": 50.822,
+   "lon": 4.395,
+   "url": "https://www.vub.be"
+  },
+  {
+   "id": "F PARIS468",
+   "parentId": null,
+   "name": {
+    "en": "Sorbonne University",
+    "local": "Sorbonne Université"
+   },
+   "short": "S",
+   "city": {
+    "hr": "Pariz",
+    "en": "Paris"
+   },
+   "country": "FR",
+   "lat": 48.847,
+   "lon": 2.357,
+   "url": "https://www.sorbonne-universite.fr"
+  },
+  {
+   "id": "F PARIS001",
+   "parentId": null,
+   "name": {
+    "en": "Panthéon-Sorbonne University",
+    "local": "Université Paris 1 Panthéon-Sorbonne"
+   },
+   "short": "P",
+   "city": {
+    "hr": "Pariz",
+    "en": "Paris"
+   },
+   "country": "FR",
+   "lat": 48.849,
+   "lon": 2.344,
+   "url": "https://www.pantheonsorbonne.fr"
+  },
+  {
+   "id": "F LYON03",
+   "parentId": null,
+   "name": {
+    "en": "Jean Moulin University Lyon 3",
+    "local": "Université Jean Moulin Lyon 3"
+   },
+   "short": "JML",
+   "city": {
+    "en": "Lyon"
+   },
+   "country": "FR",
+   "lat": 45.75,
+   "lon": 4.856,
+   "url": "https://www.univ-lyon3.fr"
+  },
+  {
+   "id": "F MARSEIL84",
+   "parentId": null,
+   "name": {
+    "en": "Aix-Marseille University",
+    "local": "Aix-Marseille Université"
+   },
+   "short": "A",
+   "city": {
+    "en": "Marseille"
+   },
+   "country": "FR",
+   "lat": 43.295,
+   "lon": 5.377,
+   "url": "https://www.univ-amu.fr"
+  },
+  {
+   "id": "F NICE42",
+   "parentId": null,
+   "name": {
+    "en": "Côte d'Azur University",
+    "local": "Université Côte d'Azur"
+   },
+   "short": "CA",
+   "city": {
+    "hr": "Nica",
+    "en": "Nice"
+   },
+   "country": "FR",
+   "lat": 43.7,
+   "lon": 7.27,
+   "url": "https://www.univ-cotedazur.fr"
+  },
+  {
+   "id": "NL AMSTERD01",
+   "parentId": null,
+   "name": {
+    "en": "University of Amsterdam",
+    "local": "Universiteit van Amsterdam"
+   },
+   "short": "A",
+   "city": {
+    "en": "Amsterdam"
+   },
+   "country": "NL",
+   "lat": 52.356,
+   "lon": 4.955,
+   "url": "https://www.uva.nl"
+  },
+  {
+   "id": "NL DELFT01",
+   "parentId": null,
+   "name": {
+    "en": "Delft University of Technology",
+    "local": "Technische Universiteit Delft"
+   },
+   "short": "DT",
+   "city": {
+    "en": "Delft"
+   },
+   "country": "NL",
+   "lat": 52.002,
+   "lon": 4.373,
+   "url": "https://www.tudelft.nl"
+  },
+  {
+   "id": "NL GRONING01",
+   "parentId": null,
+   "name": {
+    "en": "University of Groningen",
+    "local": "Rijksuniversiteit Groningen"
+   },
+   "short": "G",
+   "city": {
+    "en": "Groningen"
+   },
+   "country": "NL",
+   "lat": 53.219,
+   "lon": 6.563,
+   "url": "https://www.rug.nl"
+  },
+  {
+   "id": "UK LONDON029",
+   "parentId": null,
+   "name": {
+    "en": "University College London"
+   },
+   "short": "CL",
+   "city": {
+    "en": "London"
+   },
+   "country": "GB",
+   "lat": 51.5246,
+   "lon": -0.134,
+   "url": "https://www.ucl.ac.uk"
+  },
+  {
+   "id": "UK EDINBUR01",
+   "parentId": null,
+   "name": {
+    "en": "University of Edinburgh"
+   },
+   "short": "E",
+   "city": {
+    "en": "Edinburgh"
+   },
+   "country": "GB",
+   "lat": 55.9445,
+   "lon": -3.1892,
+   "url": "https://www.ed.ac.uk"
+  },
+  {
+   "id": "UK MANCHES01",
+   "parentId": null,
+   "name": {
+    "en": "University of Manchester"
+   },
+   "short": "M",
+   "city": {
+    "en": "Manchester"
+   },
+   "country": "GB",
+   "lat": 53.4668,
+   "lon": -2.2339,
+   "url": "https://www.manchester.ac.uk"
+  },
+  {
+   "id": "IRL DUBLIN02",
+   "parentId": null,
+   "name": {
+    "en": "Trinity College Dublin"
+   },
+   "short": "TCD",
+   "city": {
+    "en": "Dublin"
+   },
+   "country": "IE",
+   "lat": 53.3438,
+   "lon": -6.2546,
+   "url": "https://www.tcd.ie"
+  },
+  {
+   "id": "IRL GALWAY01",
+   "parentId": null,
+   "name": {
+    "en": "University of Galway",
+    "local": "Ollscoil na Gaillimhe"
+   },
+   "short": "G",
+   "city": {
+    "en": "Galway"
+   },
+   "country": "IE",
+   "lat": 53.2785,
+   "lon": -9.0603,
+   "url": "https://www.universityofgalway.ie"
+  },
+  {
+   "id": "DK KOBENHA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Copenhagen",
+    "local": "Københavns Universitet"
+   },
+   "short": "C",
+   "city": {
+    "hr": "Kopenhagen",
+    "en": "Copenhagen"
+   },
+   "country": "DK",
+   "lat": 55.6802,
+   "lon": 12.572,
+   "url": "https://www.ku.dk"
+  },
+  {
+   "id": "DK ARHUS01",
+   "parentId": null,
+   "name": {
+    "en": "Aarhus University",
+    "local": "Aarhus Universitet"
+   },
+   "short": "A",
+   "city": {
+    "en": "Aarhus"
+   },
+   "country": "DK",
+   "lat": 56.168,
+   "lon": 10.203,
+   "url": "https://www.au.dk"
+  },
+  {
+   "id": "LT VILNIUS01",
+   "parentId": null,
+   "name": {
+    "en": "Vilnius University",
+    "local": "Vilniaus universitetas"
+   },
+   "short": "V",
+   "city": {
+    "en": "Vilnius"
+   },
+   "country": "LT",
+   "lat": 54.6828,
+   "lon": 25.287,
+   "url": "https://www.vu.lt"
+  },
+  {
+   "id": "LT KAUNAS02",
+   "parentId": null,
+   "name": {
+    "en": "Kaunas University of Technology",
+    "local": "Kauno technologijos universitetas"
+   },
+   "short": "KT",
+   "city": {
+    "en": "Kaunas"
+   },
+   "country": "LT",
+   "lat": 54.899,
+   "lon": 23.912,
+   "url": "https://www.ktu.edu"
+  },
+  {
+   "id": "LV RIGA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Latvia",
+    "local": "Latvijas Universitāte"
+   },
+   "short": "L",
+   "city": {
+    "en": "Riga"
+   },
+   "country": "LV",
+   "lat": 56.951,
+   "lon": 24.116,
+   "url": "https://www.lu.lv"
+  },
+  {
+   "id": "S STOCKHO01",
+   "parentId": null,
+   "name": {
+    "en": "Stockholm University",
+    "local": "Stockholms universitet"
+   },
+   "short": "S",
+   "city": {
+    "en": "Stockholm"
+   },
+   "country": "SE",
+   "lat": 59.365,
+   "lon": 18.058,
+   "url": "https://www.su.se"
+  },
+  {
+   "id": "S LUND01",
+   "parentId": null,
+   "name": {
+    "en": "Lund University",
+    "local": "Lunds universitet"
+   },
+   "short": "L",
+   "city": {
+    "en": "Lund"
+   },
+   "country": "SE",
+   "lat": 55.7116,
+   "lon": 13.2036,
+   "url": "https://www.lu.se"
+  },
+  {
+   "id": "S UPPSALA01",
+   "parentId": null,
+   "name": {
+    "en": "Uppsala University",
+    "local": "Uppsala universitet"
+   },
+   "short": "U",
+   "city": {
+    "en": "Uppsala"
+   },
+   "country": "SE",
+   "lat": 59.85,
+   "lon": 17.63,
+   "url": "https://www.uu.se"
+  },
+  {
+   "id": "EE TARTU02",
+   "parentId": null,
+   "name": {
+    "en": "University of Tartu",
+    "local": "Tartu Ülikool"
+   },
+   "short": "T",
+   "city": {
+    "en": "Tartu"
+   },
+   "country": "EE",
+   "lat": 58.381,
+   "lon": 26.72,
+   "url": "https://www.ut.ee"
+  },
+  {
+   "id": "N OSLO01",
+   "parentId": null,
+   "name": {
+    "en": "University of Oslo",
+    "local": "Universitetet i Oslo"
+   },
+   "short": "O",
+   "city": {
+    "en": "Oslo"
+   },
+   "country": "NO",
+   "lat": 59.94,
+   "lon": 10.722,
+   "url": "https://www.uio.no"
+  },
+  {
+   "id": "N TROMSO01",
+   "parentId": null,
+   "name": {
+    "en": "UiT The Arctic University of Norway",
+    "local": "UiT Norges arktiske universitet"
+   },
+   "short": "UAN",
+   "city": {
+    "en": "Tromsø"
+   },
+   "country": "NO",
+   "lat": 69.681,
+   "lon": 18.977,
+   "url": "https://www.uit.no"
+  },
+  {
+   "id": "SF HELSINK01",
+   "parentId": null,
+   "name": {
+    "en": "University of Helsinki",
+    "local": "Helsingin yliopisto"
+   },
+   "short": "H",
+   "city": {
+    "en": "Helsinki"
+   },
+   "country": "FI",
+   "lat": 60.172,
+   "lon": 24.95,
+   "url": "https://www.helsinki.fi"
+  },
+  {
+   "id": "SF TAMPERE06",
+   "parentId": null,
+   "name": {
+    "en": "Tampere University",
+    "local": "Tampereen yliopisto"
+   },
+   "short": "T",
+   "city": {
+    "en": "Tampere"
+   },
+   "country": "FI",
+   "lat": 61.494,
+   "lon": 23.779,
+   "url": "https://www.tuni.fi"
+  },
+  {
+   "id": "IS REYKJAV01",
+   "parentId": null,
+   "name": {
+    "en": "University of Iceland",
+    "local": "Háskóli Íslands"
+   },
+   "short": "I",
+   "city": {
+    "en": "Reykjavík"
+   },
+   "country": "IS",
+   "lat": 64.14,
+   "lon": -21.95,
+   "url": "https://www.hi.is"
+  },
+  {
+   "id": "BA MOSTAR01",
+   "parentId": null,
+   "name": {
+    "en": "University of Mostar",
+    "local": "Sveučilište u Mostaru"
+   },
+   "short": "M",
+   "city": {
+    "en": "Mostar"
+   },
+   "country": "BA",
+   "lat": 43.344,
+   "lon": 17.796,
+   "url": "https://www.sum.ba"
+  },
+  {
+   "id": "BA MOSTAR02",
+   "parentId": null,
+   "name": {
+    "en": "Džemal Bijedić University of Mostar",
+    "local": "Univerzitet „Džemal Bijedić\" u Mostaru"
+   },
+   "short": "DBM",
+   "city": {
+    "en": "Mostar"
+   },
+   "country": "BA",
+   "lat": 43.352,
+   "lon": 17.809,
+   "url": "https://www.unmo.ba"
+  },
+  {
+   "id": "BA SARAJEV01",
+   "parentId": null,
+   "name": {
+    "en": "University of Sarajevo",
+    "local": "Univerzitet u Sarajevu"
+   },
+   "short": "S",
+   "city": {
+    "en": "Sarajevo"
+   },
+   "country": "BA",
+   "lat": 43.859,
+   "lon": 18.411,
+   "url": "https://www.unsa.ba"
+  },
+  {
+   "id": "BA BANJA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Banja Luka",
+    "local": "Универзитет у Бањој Луци"
+   },
+   "short": "BL",
+   "city": {
+    "en": "Banja Luka"
+   },
+   "country": "BA",
+   "lat": 44.772,
+   "lon": 17.192,
+   "url": "https://www.unibl.org"
+  },
+  {
+   "id": "MNE PODGORI01",
+   "parentId": null,
+   "name": {
+    "en": "University of Montenegro",
+    "local": "Univerzitet Crne Gore"
+   },
+   "short": "M",
+   "city": {
+    "en": "Podgorica"
+   },
+   "country": "ME",
+   "lat": 42.441,
+   "lon": 19.24,
+   "url": "https://www.ucg.ac.me"
+  },
+  {
+   "id": "RS BEOGRAD02",
+   "parentId": null,
+   "name": {
+    "en": "University of Belgrade",
+    "local": "Универзитет у Београду"
+   },
+   "short": "B",
+   "city": {
+    "hr": "Beograd",
+    "en": "Belgrade"
+   },
+   "country": "RS",
+   "lat": 44.818,
+   "lon": 20.457,
+   "url": "https://www.bg.ac.rs"
+  },
+  {
+   "id": "RS NOVISAD02",
+   "parentId": null,
+   "name": {
+    "en": "University of Novi Sad",
+    "local": "Универзитет у Новом Саду"
+   },
+   "short": "NS",
+   "city": {
+    "en": "Novi Sad"
+   },
+   "country": "RS",
+   "lat": 45.246,
+   "lon": 19.851,
+   "url": "https://www.uns.ac.rs"
+  },
+  {
+   "id": "RS NIS01",
+   "parentId": null,
+   "name": {
+    "en": "University of Niš",
+    "local": "Универзитет у Нишу"
+   },
+   "short": "N",
+   "city": {
+    "en": "Niš"
+   },
+   "country": "RS",
+   "lat": 43.32,
+   "lon": 21.896,
+   "url": "https://www.ni.ac.rs"
+  },
+  {
+   "id": "AL TIRANA01",
+   "parentId": null,
+   "name": {
+    "en": "University of Tirana",
+    "local": "Universiteti i Tiranës"
+   },
+   "short": "T",
+   "city": {
+    "en": "Tirana"
+   },
+   "country": "AL",
+   "lat": 41.317,
+   "lon": 19.815,
+   "url": "https://www.unitir.edu.al"
+  },
+  {
+   "id": "MK SKOPJE01",
+   "parentId": null,
+   "name": {
+    "en": "Ss. Cyril and Methodius University in Skopje",
+    "local": "Универзитет „Св. Кирил и Методиј\" во Скопје"
+   },
+   "short": "SCM",
+   "city": {
+    "en": "Skopje"
+   },
+   "country": "MK",
+   "lat": 41.999,
+   "lon": 21.426,
+   "url": "https://www.ukim.edu.mk"
+  },
+  {
+   "id": "BG SOFIA06",
+   "parentId": null,
+   "name": {
+    "en": "Sofia University St. Kliment Ohridski",
+    "local": "Софийски университет „Св. Климент Охридски\""
+   },
+   "short": "SSK",
+   "city": {
+    "hr": "Sofija",
+    "en": "Sofia"
+   },
+   "country": "BG",
+   "lat": 42.693,
+   "lon": 23.335,
+   "url": "https://www.uni-sofia.bg"
+  },
+  {
+   "id": "BG VARNA02",
+   "parentId": null,
+   "name": {
+    "en": "Technical University of Varna",
+    "local": "Технически университет – Варна"
+   },
+   "short": "TV",
+   "city": {
+    "en": "Varna"
+   },
+   "country": "BG",
+   "lat": 43.223,
+   "lon": 27.937,
+   "url": "https://www.tu-varna.bg"
+  },
+  {
+   "id": "RO BUCURES09",
+   "parentId": null,
+   "name": {
+    "en": "University of Bucharest",
+    "local": "Universitatea din București"
+   },
+   "short": "B",
+   "city": {
+    "hr": "Bukurešt",
+    "en": "Bucharest"
+   },
+   "country": "RO",
+   "lat": 44.435,
+   "lon": 26.101,
+   "url": "https://www.unibuc.ro"
+  },
+  {
+   "id": "RO CLUJNAP01",
+   "parentId": null,
+   "name": {
+    "en": "Babeș-Bolyai University",
+    "local": "Universitatea Babeș-Bolyai"
+   },
+   "short": "B",
+   "city": {
+    "en": "Cluj-Napoca"
+   },
+   "country": "RO",
+   "lat": 46.767,
+   "lon": 23.591,
+   "url": "https://www.ubbcluj.ro"
+  },
+  {
+   "id": "RO IASI02",
+   "parentId": null,
+   "name": {
+    "en": "Alexandru Ioan Cuza University of Iași",
+    "local": "Universitatea „Alexandru Ioan Cuza\" din Iași"
+   },
+   "short": "AIC",
+   "city": {
+    "en": "Iași"
+   },
+   "country": "RO",
+   "lat": 47.174,
+   "lon": 27.572,
+   "url": "https://www.uaic.ro"
+  },
+  {
+   "id": "ua-knu",
+   "parentId": null,
+   "name": {
+    "en": "Taras Shevchenko National University of Kyiv",
+    "local": "Київський національний університет імені Тараса Шевченка"
+   },
+   "short": "TSN",
+   "city": {
+    "hr": "Kijev",
+    "en": "Kyiv"
+   },
+   "country": "UA",
+   "lat": 50.442,
+   "lon": 30.511,
+   "url": "https://www.knu.ua"
+  },
+  {
+   "id": "ua-lnu",
+   "parentId": null,
+   "name": {
+    "en": "Ivan Franko National University of Lviv",
+    "local": "Львівський національний університет імені Івана Франка"
+   },
+   "short": "IFN",
+   "city": {
+    "hr": "Lavov",
+    "en": "Lviv"
+   },
+   "country": "UA",
+   "lat": 49.84,
+   "lon": 24.023,
+   "url": "https://www.lnu.edu.ua"
+  },
+  {
+   "id": "TR ISTANBU04",
+   "parentId": null,
+   "name": {
+    "en": "Istanbul Technical University",
+    "local": "İstanbul Teknik Üniversitesi"
+   },
+   "short": "IT",
+   "city": {
+    "en": "Istanbul"
+   },
+   "country": "TR",
+   "lat": 41.105,
+   "lon": 29.025,
+   "url": "https://www.itu.edu.tr"
+  },
+  {
+   "id": "TR ISTANBU05",
+   "parentId": null,
+   "name": {
+    "en": "Boğaziçi University",
+    "local": "Boğaziçi Üniversitesi"
+   },
+   "short": "B",
+   "city": {
+    "en": "Istanbul"
+   },
+   "country": "TR",
+   "lat": 41.084,
+   "lon": 29.051,
+   "url": "https://www.bogazici.edu.tr"
+  },
+  {
+   "id": "TR ANKARA04",
+   "parentId": null,
+   "name": {
+    "en": "Middle East Technical University",
+    "local": "Orta Doğu Teknik Üniversitesi"
+   },
+   "short": "MET",
+   "city": {
+    "en": "Ankara"
+   },
+   "country": "TR",
+   "lat": 39.891,
+   "lon": 32.783,
+   "url": "https://www.metu.edu.tr"
+  },
+  {
+   "id": "ge-tsu",
+   "parentId": null,
+   "name": {
+    "en": "Ivane Javakhishvili Tbilisi State University",
+    "local": "ივანე ჯავახიშვილის სახელობის თბილისის სახელმწიფო უნივერსიტეტი"
+   },
+   "short": "IJT",
+   "city": {
+    "en": "Tbilisi"
+   },
+   "country": "GE",
+   "lat": 41.71,
+   "lon": 44.778,
+   "url": "https://www.tsu.ge"
+  },
+  {
+   "id": "us-uiuc",
+   "parentId": null,
+   "name": {
+    "en": "University of Illinois Urbana-Champaign"
+   },
+   "short": "IU",
+   "city": {
+    "en": "Urbana-Champaign"
+   },
+   "country": "US",
+   "lat": 40.102,
+   "lon": -88.2272,
+   "url": "https://www.illinois.edu"
+  },
+  {
+   "id": "us-ucsd",
+   "parentId": null,
+   "name": {
+    "en": "University of California San Diego"
+   },
+   "short": "CSD",
+   "city": {
+    "en": "San Diego"
+   },
+   "country": "US",
+   "lat": 32.8801,
+   "lon": -117.234,
+   "url": "https://www.ucsd.edu"
+  },
+  {
+   "id": "ca-utoronto",
+   "parentId": null,
+   "name": {
+    "en": "University of Toronto"
+   },
+   "short": "T",
+   "city": {
+    "en": "Toronto"
+   },
+   "country": "CA",
+   "lat": 43.6629,
+   "lon": -79.3957,
+   "url": "https://www.utoronto.ca"
+  },
+  {
+   "id": "jp-waseda",
+   "parentId": null,
+   "name": {
+    "en": "Waseda University",
+    "local": "早稲田大学"
+   },
+   "short": "W",
+   "city": {
+    "hr": "Tokio",
+    "en": "Tokyo"
+   },
+   "country": "JP",
+   "lat": 35.709,
+   "lon": 139.719,
+   "url": "https://www.waseda.jp"
+  },
+  {
+   "id": "kr-korea",
+   "parentId": null,
+   "name": {
+    "en": "Korea University",
+    "local": "고려대학교"
+   },
+   "short": "K",
+   "city": {
+    "hr": "Seul",
+    "en": "Seoul"
+   },
+   "country": "KR",
+   "lat": 37.5895,
+   "lon": 127.0323,
+   "url": "https://www.korea.ac.kr"
+  },
+  {
+   "id": "au-unimelb",
+   "parentId": null,
+   "name": {
+    "en": "University of Melbourne"
+   },
+   "short": "M",
+   "city": {
+    "en": "Melbourne"
+   },
+   "country": "AU",
+   "lat": -37.7963,
+   "lon": 144.9614,
+   "url": "https://www.unimelb.edu.au"
+  },
+  {
+   "id": "ma-um5",
+   "parentId": null,
+   "name": {
+    "en": "Mohammed V University in Rabat",
+    "local": "Université Mohammed V de Rabat"
+   },
+   "short": "MVR",
+   "city": {
+    "en": "Rabat"
+   },
+   "country": "MA",
+   "lat": 34.006,
+   "lon": -6.85,
+   "url": "https://www.um5.ac.ma"
+  },
+  {
+   "id": "jo-ju",
+   "parentId": null,
+   "name": {
+    "en": "The University of Jordan",
+    "local": "الجامعة الأردنية"
+   },
+   "short": "J",
+   "city": {
+    "hr": "Aman",
+    "en": "Amman"
+   },
+   "country": "JO",
+   "lat": 32.016,
+   "lon": 35.872,
+   "url": "https://www.ju.edu.jo"
+  }
+ ],
+ "agreements": [
+  {
+   "id": "a-0001",
+   "a": "HR SPLIT01-efst",
+   "b": "A GRAZ01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0002",
+   "a": "HR SPLIT01-efst",
+   "b": "A WIEN01",
+   "fields": [
+    "0311"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0003",
+   "a": "HR SPLIT01-efst",
+   "b": "AL TIRANA01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0004",
+   "a": "HR SPLIT01-efst",
+   "b": "au-unimelb",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0005",
+   "a": "HR SPLIT01-efst",
+   "b": "B GENT01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0006",
+   "a": "HR SPLIT01-efst",
+   "b": "B LEUVEN01",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0007",
+   "a": "HR SPLIT01-efst",
+   "b": "CZ PRAHA07",
+   "fields": [
+    "0413",
+    "1015"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0008",
+   "a": "HR SPLIT01-efst",
+   "b": "D HEIDELB01",
+   "fields": [
+    "0311",
+    "0410"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0009",
+   "a": "HR SPLIT01-efst",
+   "b": "DK ARHUS01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0010",
+   "a": "HR SPLIT01-efst",
+   "b": "E BARCELO15",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0011",
+   "a": "HR SPLIT01-efst",
+   "b": "E MADRID03",
+   "fields": [
+    "0311",
+    "0413"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0012",
+   "a": "HR SPLIT01-efst",
+   "b": "E MADRID14",
+   "fields": [
+    "0311"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0013",
+   "a": "HR SPLIT01-efst",
+   "b": "EE TARTU02",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0014",
+   "a": "HR SPLIT01-efst",
+   "b": "F PARIS001",
+   "fields": [
+    "0311",
+    "0413"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0015",
+   "a": "HR SPLIT01-efst",
+   "b": "G THESSAL01",
+   "fields": [
+    "0410",
+    "1015"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0016",
+   "a": "HR SPLIT01-efst",
+   "b": "ge-tsu",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0017",
+   "a": "HR SPLIT01-efst",
+   "b": "HU PECS01",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0018",
+   "a": "HR SPLIT01-efst",
+   "b": "I BARI01",
+   "fields": [
+    "0311",
+    "0413"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0019",
+   "a": "HR SPLIT01-efst",
+   "b": "I MILANO02",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0020",
+   "a": "HR SPLIT01-efst",
+   "b": "I ROMA06",
+   "fields": [
+    "0311"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0021",
+   "a": "HR SPLIT01-efst",
+   "b": "I ROMA16",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0022",
+   "a": "HR SPLIT01-efst",
+   "b": "kr-korea",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0023",
+   "a": "HR SPLIT01-efst",
+   "b": "MK SKOPJE01",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0024",
+   "a": "HR SPLIT01-efst",
+   "b": "MNE PODGORI01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0025",
+   "a": "HR SPLIT01-efst",
+   "b": "P LISBOA03",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0026",
+   "a": "HR SPLIT01-efst",
+   "b": "P LISBOA07",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0027",
+   "a": "HR SPLIT01-efst",
+   "b": "P PORTO02",
+   "fields": [
+    "0413",
+    "1015"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0028",
+   "a": "HR SPLIT01-efst",
+   "b": "PL KRAKOW01",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0029",
+   "a": "HR SPLIT01-efst",
+   "b": "PL KRAKOW04",
+   "fields": [
+    "0410",
+    "1015"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0030",
+   "a": "HR SPLIT01-efst",
+   "b": "RO CLUJNAP01",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0031",
+   "a": "HR SPLIT01-efst",
+   "b": "RO IASI02",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0032",
+   "a": "HR SPLIT01-efst",
+   "b": "RS BEOGRAD02",
+   "fields": [
+    "0413"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0033",
+   "a": "HR SPLIT01-efst",
+   "b": "S LUND01",
+   "fields": [
+    "0410",
+    "0413"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0034",
+   "a": "HR SPLIT01-efst",
+   "b": "SF HELSINK01",
+   "fields": [
+    "0413",
+    "1015"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0035",
+   "a": "HR SPLIT01-efst",
+   "b": "TR ISTANBU04",
+   "fields": [
+    "1015"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0036",
+   "a": "HR SPLIT01-efst",
+   "b": "TR ISTANBU05",
+   "fields": [
+    "0311",
+    "1015"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0037",
+   "a": "HR SPLIT01-efst",
+   "b": "ua-knu",
+   "fields": [
+    "0410"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0038",
+   "a": "HR SPLIT01-efst",
+   "b": "us-ucsd",
+   "fields": [
+    "0311"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0039",
+   "a": "HR SPLIT01-fesb",
+   "b": "A GRAZ01",
+   "fields": [
+    "0613",
+    "0715"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0040",
+   "a": "HR SPLIT01-fesb",
+   "b": "A GRAZ02",
+   "fields": [
+    "0715",
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0041",
+   "a": "HR SPLIT01-fesb",
+   "b": "A WIEN02",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0042",
+   "a": "HR SPLIT01-fesb",
+   "b": "au-unimelb",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0043",
+   "a": "HR SPLIT01-fesb",
+   "b": "B BRUSSEL01",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0044",
+   "a": "HR SPLIT01-fesb",
+   "b": "B BRUXEL04",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0045",
+   "a": "HR SPLIT01-fesb",
+   "b": "BA MOSTAR01",
+   "fields": [
+    "0714",
+    "0716"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0046",
+   "a": "HR SPLIT01-fesb",
+   "b": "BA MOSTAR02",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0047",
+   "a": "HR SPLIT01-fesb",
+   "b": "CY NICOSIA01",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0048",
+   "a": "HR SPLIT01-fesb",
+   "b": "CZ BRNO05",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0049",
+   "a": "HR SPLIT01-fesb",
+   "b": "D BERLIN13",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0050",
+   "a": "HR SPLIT01-fesb",
+   "b": "DK ARHUS01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0051",
+   "a": "HR SPLIT01-fesb",
+   "b": "E BARCELO01",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0052",
+   "a": "HR SPLIT01-fesb",
+   "b": "E BARCELO03",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0053",
+   "a": "HR SPLIT01-fesb",
+   "b": "E MADRID05",
+   "fields": [
+    "0613",
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0054",
+   "a": "HR SPLIT01-fesb",
+   "b": "E VALENCI02",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0055",
+   "a": "HR SPLIT01-fesb",
+   "b": "F MARSEIL84",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0056",
+   "a": "HR SPLIT01-fesb",
+   "b": "G ATHINE02",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0057",
+   "a": "HR SPLIT01-fesb",
+   "b": "G KRITIS09",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0058",
+   "a": "HR SPLIT01-fesb",
+   "b": "HU BUDAPES02",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0059",
+   "a": "HR SPLIT01-fesb",
+   "b": "I ANCONA01",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0060",
+   "a": "HR SPLIT01-fesb",
+   "b": "I MILANO01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0061",
+   "a": "HR SPLIT01-fesb",
+   "b": "I MILANO02",
+   "fields": [
+    "0715",
+    "0716"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0062",
+   "a": "HR SPLIT01-fesb",
+   "b": "I NAPOLI01",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0063",
+   "a": "HR SPLIT01-fesb",
+   "b": "I PADOVA01",
+   "fields": [
+    "0714",
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0064",
+   "a": "HR SPLIT01-fesb",
+   "b": "I ROMA01",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0065",
+   "a": "HR SPLIT01-fesb",
+   "b": "I TORINO02",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0066",
+   "a": "HR SPLIT01-fesb",
+   "b": "IRL DUBLIN02",
+   "fields": [
+    "0715",
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0067",
+   "a": "HR SPLIT01-fesb",
+   "b": "IRL GALWAY01",
+   "fields": [
+    "0714",
+    "0716"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0068",
+   "a": "HR SPLIT01-fesb",
+   "b": "LT KAUNAS02",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0069",
+   "a": "HR SPLIT01-fesb",
+   "b": "P COIMBRA01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0070",
+   "a": "HR SPLIT01-fesb",
+   "b": "P LISBOA03",
+   "fields": [
+    "0613",
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0071",
+   "a": "HR SPLIT01-fesb",
+   "b": "PL GDANSK01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0072",
+   "a": "HR SPLIT01-fesb",
+   "b": "PL KRAKOW01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0073",
+   "a": "HR SPLIT01-fesb",
+   "b": "PL KRAKOW02",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0074",
+   "a": "HR SPLIT01-fesb",
+   "b": "RO CLUJNAP01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0075",
+   "a": "HR SPLIT01-fesb",
+   "b": "RS NOVISAD02",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0076",
+   "a": "HR SPLIT01-fesb",
+   "b": "S STOCKHO01",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0077",
+   "a": "HR SPLIT01-fesb",
+   "b": "SF TAMPERE06",
+   "fields": [
+    "0715",
+    "0716"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0078",
+   "a": "HR SPLIT01-fesb",
+   "b": "SI MARIBOR01",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0079",
+   "a": "HR SPLIT01-fesb",
+   "b": "SK KOSICE03",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0080",
+   "a": "HR SPLIT01-fesb",
+   "b": "TR ANKARA04",
+   "fields": [
+    "0715"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0081",
+   "a": "HR SPLIT01-fesb",
+   "b": "TR ISTANBU04",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0082",
+   "a": "HR SPLIT01-fesb",
+   "b": "UK MANCHES01",
+   "fields": [
+    "0714"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0083",
+   "a": "HR SPLIT01-ffst",
+   "b": "AL TIRANA01",
+   "fields": [
+    "0111"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0084",
+   "a": "HR SPLIT01-ffst",
+   "b": "au-unimelb",
+   "fields": [
+    "0222",
+    "0231"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0085",
+   "a": "HR SPLIT01-ffst",
+   "b": "B BRUXEL04",
+   "fields": [
+    "0313"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0086",
+   "a": "HR SPLIT01-ffst",
+   "b": "B GENT01",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0087",
+   "a": "HR SPLIT01-ffst",
+   "b": "BA MOSTAR02",
+   "fields": [
+    "0313"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0088",
+   "a": "HR SPLIT01-ffst",
+   "b": "CZ PRAHA07",
+   "fields": [
+    "0313"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0089",
+   "a": "HR SPLIT01-ffst",
+   "b": "DK KOBENHA01",
+   "fields": [
+    "0222",
+    "0313"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0090",
+   "a": "HR SPLIT01-ffst",
+   "b": "E VALENCI01",
+   "fields": [
+    "0111",
+    "0231"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0091",
+   "a": "HR SPLIT01-ffst",
+   "b": "F LYON03",
+   "fields": [
+    "0111"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0092",
+   "a": "HR SPLIT01-ffst",
+   "b": "G ATHINE01",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0093",
+   "a": "HR SPLIT01-ffst",
+   "b": "I ANCONA01",
+   "fields": [
+    "0222",
+    "0232"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0094",
+   "a": "HR SPLIT01-ffst",
+   "b": "I NAPOLI01",
+   "fields": [
+    "0231"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0095",
+   "a": "HR SPLIT01-ffst",
+   "b": "I PADOVA01",
+   "fields": [
+    "0231",
+    "0232"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0096",
+   "a": "HR SPLIT01-ffst",
+   "b": "I ROMA01",
+   "fields": [
+    "0111",
+    "0232"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0097",
+   "a": "HR SPLIT01-ffst",
+   "b": "I ROMA16",
+   "fields": [
+    "0313"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0098",
+   "a": "HR SPLIT01-ffst",
+   "b": "IRL GALWAY01",
+   "fields": [
+    "0222",
+    "0231"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0099",
+   "a": "HR SPLIT01-ffst",
+   "b": "jp-waseda",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0100",
+   "a": "HR SPLIT01-ffst",
+   "b": "LT VILNIUS01",
+   "fields": [
+    "0111",
+    "0231"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0101",
+   "a": "HR SPLIT01-ffst",
+   "b": "LV RIGA01",
+   "fields": [
+    "0232",
+    "0313"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0102",
+   "a": "HR SPLIT01-ffst",
+   "b": "ma-um5",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0103",
+   "a": "HR SPLIT01-ffst",
+   "b": "NL GRONING01",
+   "fields": [
+    "0222"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0104",
+   "a": "HR SPLIT01-ffst",
+   "b": "P COIMBRA01",
+   "fields": [
+    "0111"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0105",
+   "a": "HR SPLIT01-ffst",
+   "b": "P PORTO02",
+   "fields": [
+    "0111",
+    "0232"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0106",
+   "a": "HR SPLIT01-ffst",
+   "b": "PL KRAKOW01",
+   "fields": [
+    "0222"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0107",
+   "a": "HR SPLIT01-ffst",
+   "b": "PL WARSZAW01",
+   "fields": [
+    "0313"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0108",
+   "a": "HR SPLIT01-ffst",
+   "b": "RO IASI02",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0109",
+   "a": "HR SPLIT01-ffst",
+   "b": "RS NIS01",
+   "fields": [
+    "0232"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0110",
+   "a": "HR SPLIT01-ffst",
+   "b": "S STOCKHO01",
+   "fields": [
+    "0222"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0111",
+   "a": "HR SPLIT01-ffst",
+   "b": "SI KOPER03",
+   "fields": [
+    "0232",
+    "0313"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0112",
+   "a": "HR SPLIT01-ffst",
+   "b": "UK LONDON029",
+   "fields": [
+    "0222"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0113",
+   "a": "HR SPLIT01-fgag",
+   "b": "A WIEN02",
+   "fields": [
+    "0532"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0114",
+   "a": "HR SPLIT01-fgag",
+   "b": "CZ PRAHA10",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0115",
+   "a": "HR SPLIT01-fgag",
+   "b": "D MUNCHEN02",
+   "fields": [
+    "0532",
+    "0731"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0116",
+   "a": "HR SPLIT01-fgag",
+   "b": "E BARCELO03",
+   "fields": [
+    "0532",
+    "0732"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0117",
+   "a": "HR SPLIT01-fgag",
+   "b": "E VALENCI02",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0118",
+   "a": "HR SPLIT01-fgag",
+   "b": "F PARIS468",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0119",
+   "a": "HR SPLIT01-fgag",
+   "b": "LT KAUNAS02",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0120",
+   "a": "HR SPLIT01-fgag",
+   "b": "N TROMSO01",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0121",
+   "a": "HR SPLIT01-fgag",
+   "b": "PL KRAKOW02",
+   "fields": [
+    "0532",
+    "0731"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0122",
+   "a": "HR SPLIT01-fgag",
+   "b": "RS NOVISAD02",
+   "fields": [
+    "0532",
+    "0732"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0123",
+   "a": "HR SPLIT01-fgag",
+   "b": "SF TAMPERE06",
+   "fields": [
+    "0732"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0124",
+   "a": "HR SPLIT01-fgag",
+   "b": "SI LJUBLJA01",
+   "fields": [
+    "0532"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0125",
+   "a": "HR SPLIT01-fgag",
+   "b": "TR ANKARA04",
+   "fields": [
+    "0731"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0126",
+   "a": "HR SPLIT01-fgag",
+   "b": "us-uiuc",
+   "fields": [
+    "0731"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0127",
+   "a": "HR SPLIT01-kbf",
+   "b": "DK KOBENHA01",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0128",
+   "a": "HR SPLIT01-kbf",
+   "b": "I MILANO16",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0129",
+   "a": "HR SPLIT01-kbf",
+   "b": "I ROMA16",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0130",
+   "a": "HR SPLIT01-kbf",
+   "b": "MT MALTA01",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 6,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0131",
+   "a": "HR SPLIT01-kbf",
+   "b": "PL GDANSK01",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0132",
+   "a": "HR SPLIT01-kbf",
+   "b": "SK BRATISL02",
+   "fields": [
+    "0221"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0133",
+   "a": "HR SPLIT01-kifst",
+   "b": "CY NICOSIA01",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0134",
+   "a": "HR SPLIT01-kifst",
+   "b": "E MADRID03",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0135",
+   "a": "HR SPLIT01-kifst",
+   "b": "HU BUDAPES01",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0136",
+   "a": "HR SPLIT01-kifst",
+   "b": "I MILANO01",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0137",
+   "a": "HR SPLIT01-kifst",
+   "b": "I PADOVA01",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0138",
+   "a": "HR SPLIT01-kifst",
+   "b": "NL GRONING01",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0139",
+   "a": "HR SPLIT01-kifst",
+   "b": "SK BRATISL02",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 3,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0140",
+   "a": "HR SPLIT01-kifst",
+   "b": "us-ucsd",
+   "fields": [
+    "1014"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0141",
+   "a": "HR SPLIT01-ktf",
+   "b": "A WIEN05",
+   "fields": [
+    "0711"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0142",
+   "a": "HR SPLIT01-ktf",
+   "b": "au-unimelb",
+   "fields": [
+    "0711",
+    "0721"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0143",
+   "a": "HR SPLIT01-ktf",
+   "b": "BG VARNA02",
+   "fields": [
+    "0531"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0144",
+   "a": "HR SPLIT01-ktf",
+   "b": "I FIRENZE01",
+   "fields": [
+    "0721"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0145",
+   "a": "HR SPLIT01-ktf",
+   "b": "NL AMSTERD01",
+   "fields": [
+    "0711",
+    "0721"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0146",
+   "a": "HR SPLIT01-ktf",
+   "b": "PL GDANSK02",
+   "fields": [
+    "0531",
+    "0711"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0147",
+   "a": "HR SPLIT01-ktf",
+   "b": "PL WARSZAW02",
+   "fields": [
+    "0711"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0148",
+   "a": "HR SPLIT01-ktf",
+   "b": "PL WROCLAW01",
+   "fields": [
+    "0721"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0149",
+   "a": "HR SPLIT01-ktf",
+   "b": "RO BUCURES09",
+   "fields": [
+    "0711",
+    "0721"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0150",
+   "a": "HR SPLIT01-ktf",
+   "b": "RO IASI02",
+   "fields": [
+    "0531",
+    "0711"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0151",
+   "a": "HR SPLIT01-ktf",
+   "b": "SF TAMPERE06",
+   "fields": [
+    "0531"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0152",
+   "a": "HR SPLIT01-ktf",
+   "b": "TR ISTANBU04",
+   "fields": [
+    "0711"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0153",
+   "a": "HR SPLIT01-mefst",
+   "b": "BA SARAJEV01",
+   "fields": [
+    "0916"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0154",
+   "a": "HR SPLIT01-mefst",
+   "b": "ca-utoronto",
+   "fields": [
+    "0916"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0155",
+   "a": "HR SPLIT01-mefst",
+   "b": "D MUNCHEN01",
+   "fields": [
+    "0911",
+    "0916"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0156",
+   "a": "HR SPLIT01-mefst",
+   "b": "DK ARHUS01",
+   "fields": [
+    "0916"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0157",
+   "a": "HR SPLIT01-mefst",
+   "b": "E GRANADA01",
+   "fields": [
+    "0912"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0158",
+   "a": "HR SPLIT01-mefst",
+   "b": "HU PECS01",
+   "fields": [
+    "0911"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0159",
+   "a": "HR SPLIT01-mefst",
+   "b": "I BARI01",
+   "fields": [
+    "0911"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0160",
+   "a": "HR SPLIT01-mefst",
+   "b": "I BOLOGNA01",
+   "fields": [
+    "0916"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0161",
+   "a": "HR SPLIT01-mefst",
+   "b": "I MILANO16",
+   "fields": [
+    "0911",
+    "0912"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0162",
+   "a": "HR SPLIT01-mefst",
+   "b": "IRL GALWAY01",
+   "fields": [
+    "0912",
+    "0916"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0163",
+   "a": "HR SPLIT01-mefst",
+   "b": "jp-waseda",
+   "fields": [
+    "0912"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0164",
+   "a": "HR SPLIT01-mefst",
+   "b": "ma-um5",
+   "fields": [
+    "0911"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0165",
+   "a": "HR SPLIT01-mefst",
+   "b": "PL WARSZAW02",
+   "fields": [
+    "0912"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0166",
+   "a": "HR SPLIT01-mefst",
+   "b": "SI KOPER03",
+   "fields": [
+    "0912",
+    "0916"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0167",
+   "a": "HR SPLIT01-mefst",
+   "b": "SI LJUBLJA01",
+   "fields": [
+    "0911"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0168",
+   "a": "HR SPLIT01-mefst",
+   "b": "UK EDINBUR01",
+   "fields": [
+    "0916"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0169",
+   "a": "HR SPLIT01-ofz",
+   "b": "B LEUVEN01",
+   "fields": [
+    "0531"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0170",
+   "a": "HR SPLIT01-ofz",
+   "b": "I ROMA16",
+   "fields": [
+    "0588"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0171",
+   "a": "HR SPLIT01-ofz",
+   "b": "N OSLO01",
+   "fields": [
+    "0531",
+    "0588"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0172",
+   "a": "HR SPLIT01-oss",
+   "b": "RS NIS01",
+   "fields": [
+    "0411",
+    "0715"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0173",
+   "a": "HR SPLIT01-oss",
+   "b": "SI MARIBOR01",
+   "fields": [
+    "0411"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0174",
+   "a": "HR SPLIT01-oss",
+   "b": "UK MANCHES01",
+   "fields": [
+    "0612"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0175",
+   "a": "HR SPLIT01-ozs",
+   "b": "E MADRID04",
+   "fields": [
+    "0913",
+    "0915"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0176",
+   "a": "HR SPLIT01-ozs",
+   "b": "NL GRONING01",
+   "fields": [
+    "0913"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0177",
+   "a": "HR SPLIT01-ozs",
+   "b": "P LISBOA109",
+   "fields": [
+    "0913"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0178",
+   "a": "HR SPLIT01-ozs",
+   "b": "S UPPSALA01",
+   "fields": [
+    "0913"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0179",
+   "a": "HR SPLIT01-pfst",
+   "b": "B BRUSSEL01",
+   "fields": [
+    "0716",
+    "1041"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0180",
+   "a": "HR SPLIT01-pfst",
+   "b": "D BONN01",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0181",
+   "a": "HR SPLIT01-pfst",
+   "b": "G ATHINE02",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0182",
+   "a": "HR SPLIT01-pfst",
+   "b": "I BOLOGNA01",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0183",
+   "a": "HR SPLIT01-pfst",
+   "b": "I TORINO02",
+   "fields": [
+    "1041"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0184",
+   "a": "HR SPLIT01-pfst",
+   "b": "LT KAUNAS02",
+   "fields": [
+    "0716",
+    "1041"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0185",
+   "a": "HR SPLIT01-pfst",
+   "b": "PL WARSZAW02",
+   "fields": [
+    "1041"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0186",
+   "a": "HR SPLIT01-pfst",
+   "b": "RO CLUJNAP01",
+   "fields": [
+    "1041"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0187",
+   "a": "HR SPLIT01-pfst",
+   "b": "RS BEOGRAD02",
+   "fields": [
+    "0716"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0188",
+   "a": "HR SPLIT01-pmfst",
+   "b": "A GRAZ02",
+   "fields": [
+    "0533",
+    "0613"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0189",
+   "a": "HR SPLIT01-pmfst",
+   "b": "A WIEN02",
+   "fields": [
+    "0511"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0190",
+   "a": "HR SPLIT01-pmfst",
+   "b": "BA BANJA01",
+   "fields": [
+    "0533"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0191",
+   "a": "HR SPLIT01-pmfst",
+   "b": "BG SOFIA06",
+   "fields": [
+    "0541"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0192",
+   "a": "HR SPLIT01-pmfst",
+   "b": "CZ PRAHA07",
+   "fields": [
+    "0541",
+    "0613"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0193",
+   "a": "HR SPLIT01-pmfst",
+   "b": "D BERLIN01",
+   "fields": [
+    "0613"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0194",
+   "a": "HR SPLIT01-pmfst",
+   "b": "E LAS-PAL01",
+   "fields": [
+    "0511",
+    "0613"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0195",
+   "a": "HR SPLIT01-pmfst",
+   "b": "F MARSEIL84",
+   "fields": [
+    "0511",
+    "0613"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0196",
+   "a": "HR SPLIT01-pmfst",
+   "b": "G ATHINE01",
+   "fields": [
+    "0511",
+    "0613"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0197",
+   "a": "HR SPLIT01-pmfst",
+   "b": "G KRITIS09",
+   "fields": [
+    "0541"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0198",
+   "a": "HR SPLIT01-pmfst",
+   "b": "ge-tsu",
+   "fields": [
+    "0541"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0199",
+   "a": "HR SPLIT01-pmfst",
+   "b": "I MILANO01",
+   "fields": [
+    "0511"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0200",
+   "a": "HR SPLIT01-pmfst",
+   "b": "I PADOVA01",
+   "fields": [
+    "0511"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0201",
+   "a": "HR SPLIT01-pmfst",
+   "b": "I TRIESTE01",
+   "fields": [
+    "0541",
+    "0613"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0202",
+   "a": "HR SPLIT01-pmfst",
+   "b": "IRL GALWAY01",
+   "fields": [
+    "0541"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0203",
+   "a": "HR SPLIT01-pmfst",
+   "b": "PL WARSZAW02",
+   "fields": [
+    "0533"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0204",
+   "a": "HR SPLIT01-pmfst",
+   "b": "RO CLUJNAP01",
+   "fields": [
+    "0511",
+    "0613"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0205",
+   "a": "HR SPLIT01-pmfst",
+   "b": "S STOCKHO01",
+   "fields": [
+    "0541"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0206",
+   "a": "HR SPLIT01-pmfst",
+   "b": "SF HELSINK01",
+   "fields": [
+    "0533"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 6,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0207",
+   "a": "HR SPLIT01-pmfst",
+   "b": "ua-lnu",
+   "fields": [
+    "0511"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0208",
+   "a": "HR SPLIT01-pravst",
+   "b": "A GRAZ01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0209",
+   "a": "HR SPLIT01-pravst",
+   "b": "G THESSAL01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0210",
+   "a": "HR SPLIT01-pravst",
+   "b": "I BOLOGNA01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0211",
+   "a": "HR SPLIT01-pravst",
+   "b": "I MILANO02",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0212",
+   "a": "HR SPLIT01-pravst",
+   "b": "I TRIESTE01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0213",
+   "a": "HR SPLIT01-pravst",
+   "b": "NL GRONING01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0214",
+   "a": "HR SPLIT01-pravst",
+   "b": "P LISBOA109",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0215",
+   "a": "HR SPLIT01-pravst",
+   "b": "P PORTO02",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0216",
+   "a": "HR SPLIT01-pravst",
+   "b": "PL WARSZAW01",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0217",
+   "a": "HR SPLIT01-pravst",
+   "b": "RO IASI02",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0218",
+   "a": "HR SPLIT01-pravst",
+   "b": "SK BRATISL02",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0219",
+   "a": "HR SPLIT01-pravst",
+   "b": "us-ucsd",
+   "fields": [
+    "0421"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0220",
+   "a": "HR SPLIT01-umas",
+   "b": "A GRAZ02",
+   "fields": [
+    "0211",
+    "0215"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0221",
+   "a": "HR SPLIT01-umas",
+   "b": "A WIEN01",
+   "fields": [
+    "0211",
+    "0213"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0222",
+   "a": "HR SPLIT01-umas",
+   "b": "CH ZURICH01",
+   "fields": [
+    "0211"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0223",
+   "a": "HR SPLIT01-umas",
+   "b": "CY NICOSIA01",
+   "fields": [
+    "0212",
+    "0213"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0224",
+   "a": "HR SPLIT01-umas",
+   "b": "D HAMBURG01",
+   "fields": [
+    "0213"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0225",
+   "a": "HR SPLIT01-umas",
+   "b": "D HEIDELB01",
+   "fields": [
+    "0211",
+    "0213"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0226",
+   "a": "HR SPLIT01-umas",
+   "b": "F NICE42",
+   "fields": [
+    "0212"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0227",
+   "a": "HR SPLIT01-umas",
+   "b": "I PADOVA01",
+   "fields": [
+    "0212"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0228",
+   "a": "HR SPLIT01-umas",
+   "b": "I ROMA01",
+   "fields": [
+    "0211",
+    "0215"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0229",
+   "a": "HR SPLIT01-umas",
+   "b": "RS BEOGRAD02",
+   "fields": [
+    "0211"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0230",
+   "a": "HR SPLIT01-umas",
+   "b": "UK LONDON029",
+   "fields": [
+    "0212"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 4,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0231",
+   "a": "HR SPLIT01-umas",
+   "b": "us-ucsd",
+   "fields": [
+    "0212",
+    "0213"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0232",
+   "a": "HR SPLIT01",
+   "b": "BA MOSTAR01",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0233",
+   "a": "HR SPLIT01",
+   "b": "BG VARNA02",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0234",
+   "a": "HR SPLIT01",
+   "b": "D BERLIN01",
+   "fields": [
+    "0011"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0235",
+   "a": "HR SPLIT01",
+   "b": "D MUNCHEN01",
+   "fields": [
+    "0031"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0236",
+   "a": "HR SPLIT01",
+   "b": "E BARCELO01",
+   "fields": [
+    "0031"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0237",
+   "a": "HR SPLIT01",
+   "b": "E MADRID04",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0238",
+   "a": "HR SPLIT01",
+   "b": "IS REYKJAV01",
+   "fields": [
+    "0011"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0239",
+   "a": "HR SPLIT01",
+   "b": "jo-ju",
+   "fields": [
+    "0011"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0240",
+   "a": "HR SPLIT01",
+   "b": "LT VILNIUS01",
+   "fields": [
+    "0011"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0241",
+   "a": "HR SPLIT01",
+   "b": "N TROMSO01",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "BA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0242",
+   "a": "HR SPLIT01",
+   "b": "NL DELFT01",
+   "fields": [
+    "0011"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2021/22",
+   "validTo": "2027/28"
+  },
+  {
+   "id": "a-0243",
+   "a": "HR SPLIT01",
+   "b": "P PORTO02",
+   "fields": [
+    "0031",
+    "0988"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 3,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0244",
+   "a": "HR SPLIT01",
+   "b": "PL GDANSK02",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "staff-teaching"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0245",
+   "a": "HR SPLIT01",
+   "b": "PL KRAKOW01",
+   "fields": [
+    "0031"
+   ],
+   "levels": [
+    "MA",
+    "PhD"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0246",
+   "a": "HR SPLIT01",
+   "b": "PL WARSZAW01",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "BA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 5,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0247",
+   "a": "HR SPLIT01",
+   "b": "RO CLUJNAP01",
+   "fields": [
+    "0031"
+   ],
+   "levels": [
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 2,
+   "months": 10,
+   "validFrom": "2023/24",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0248",
+   "a": "HR SPLIT01",
+   "b": "SI KOPER03",
+   "fields": [
+    "0031"
+   ],
+   "levels": [
+    "BA",
+    "MA"
+   ],
+   "types": [
+    "study"
+   ],
+   "places": 1,
+   "months": 10,
+   "validFrom": "2024/25",
+   "validTo": "2028/29"
+  },
+  {
+   "id": "a-0249",
+   "a": "HR SPLIT01",
+   "b": "SI MARIBOR01",
+   "fields": [
+    "0988"
+   ],
+   "levels": [
+    "PhD"
+   ],
+   "types": [
+    "study",
+    "traineeship"
+   ],
+   "places": 1,
+   "months": 5,
+   "validFrom": "2022/23",
+   "validTo": "2028/29"
+  }
+ ]
+}
